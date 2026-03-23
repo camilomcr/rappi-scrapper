@@ -2,7 +2,7 @@
 title: Competitive Intelligence — Delivery CDMX
 emoji: "\U0001F6F5"
 colorFrom: red
-colorTo: orange
+colorTo: purple
 sdk: streamlit
 sdk_version: 1.45.1
 app_file: app.py

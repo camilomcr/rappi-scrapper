@@ -11,6 +11,8 @@ build/
 .env
 .env.local
 
+docs/*
+
 # IDE
 .vscode/
 .idea/
