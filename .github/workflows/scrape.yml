@@ -1,0 +1,114 @@
+name: Scraping Competitivo
+
+on:
+  # Ejecucion manual desde GitHub UI
+  workflow_dispatch:
+    inputs:
+      platforms:
+        description: 'Plataformas (separadas por espacio)'
+        required: false
+        default: 'rappi uber_eats didi_food'
+        type: string
+      max_addresses:
+        description: 'Numero maximo de direcciones'
+        required: false
+        default: '5'
+        type: string
+      zones:
+        description: 'Zonas (separadas por espacio, vacio=todas)'
+        required: false
+        default: ''
+        type: string
+
+  # Programado: cada dia a las 8am UTC (2am CDMX)
+  schedule:
+    - cron: '0 8 * * *'
+
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+          cache: 'pip'
+
+      - name: Install dependencies
+        run: |
+          pip install -r requirements.txt
+          playwright install chromium --with-deps
+
+      - name: Create data directories
+        run: mkdir -p data/raw data/processed data/screenshots logs
+
+      - name: Run scraper
+        run: |
+          PLATFORMS="${{ github.event.inputs.platforms || 'rappi uber_eats didi_food' }}"
+          MAX_ADDR="${{ github.event.inputs.max_addresses || '5' }}"
+          ZONES="${{ github.event.inputs.zones || '' }}"
+
+          CMD="python run_scraper.py --platforms $PLATFORMS --max-addresses $MAX_ADDR"
+          if [ -n "$ZONES" ]; then
+            CMD="$CMD --zones $ZONES"
+          fi
+
+          echo "Running: $CMD"
+          $CMD
+
+      - name: Upload scraped data
+        uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: scraped-data-${{ github.run_number }}
+          path: |
+            data/processed/competitive_data_*.json
+            data/processed/competitive_data_*.csv
+          retention-days: 30
+
+      - name: Upload screenshots
+        uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: scraper-screenshots-${{ github.run_number }}
+          path: data/screenshots/
+          retention-days: 7
+
+      - name: Upload logs
+        uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: scraper-logs-${{ github.run_number }}
+          path: logs/
+          retention-days: 7
+
+      - name: Commit data to repo
+        if: success()
+        continue-on-error: true
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/processed/
+          git diff --staged --quiet || git commit -m "chore: update scraped data [$(date +%Y-%m-%d)]"
+          git push
+
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+          cache: 'pip'
+      - name: Install dependencies
+        run: |
+          pip install -r requirements.txt
+          # Playwright import is needed by scraper modules even for unit tests
+          playwright install chromium --with-deps
+      # Skip test_rappi_live.py — requires real browser interaction with live sites
+      - run: python -m pytest tests/ -v --ignore=tests/test_rappi_live.py

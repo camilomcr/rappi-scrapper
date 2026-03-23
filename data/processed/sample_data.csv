@@ -1,0 +1,193 @@
+﻿platform,address_id,address,zone,nse,store_id,store_name,timestamp,store_available,delivery_fee,service_fee,estimated_delivery_time,total_price,error,active_discounts,product_product_id,product_name,product_price,product_original_price,product_available
+rappi,1,"Eje Central Lázaro Cárdenas 26, Centro Histórico",centro,medio,mcdonalds,McDonald's,2026-03-22T15:22:35.386211,True,0.0,9.01,18-40 min,410.14,,Envío Gratis,big_mac,Big Mac,103.82,,True
+rappi,1,"Eje Central Lázaro Cárdenas 26, Centro Histórico",centro,medio,mcdonalds,McDonald's,2026-03-22T15:22:35.386211,True,0.0,9.01,18-40 min,410.14,,Envío Gratis,mctrio_big_mac,McTrio Big Mac,183.23,,True
+rappi,1,"Eje Central Lázaro Cárdenas 26, Centro Histórico",centro,medio,mcdonalds,McDonald's,2026-03-22T15:22:35.386211,True,0.0,9.01,18-40 min,410.14,,Envío Gratis,mcnuggets_10,McNuggets 10 pzas,114.08,,True
+rappi,1,"Eje Central Lázaro Cárdenas 26, Centro Histórico",centro,medio,burger_king,Burger King,2026-03-22T15:22:35.386211,True,0.0,9.47,21-31 min,260.83,,Envío Gratis,whopper,Whopper,98.5,,True
+rappi,1,"Eje Central Lázaro Cárdenas 26, Centro Histórico",centro,medio,burger_king,Burger King,2026-03-22T15:22:35.386211,True,0.0,9.47,21-31 min,260.83,,Envío Gratis,combo_whopper,Combo Whopper,152.86,181.07,True
+rappi,1,"Eje Central Lázaro Cárdenas 26, Centro Histórico",centro,medio,starbucks,Starbucks,2026-03-22T15:22:35.386211,True,0.0,8.75,16-30 min,188.48,,Envío Gratis,caffe_americano,Caffe Americano Grande,70.3,83.79,True
+rappi,1,"Eje Central Lázaro Cárdenas 26, Centro Histórico",centro,medio,starbucks,Starbucks,2026-03-22T15:22:35.386211,True,0.0,8.75,16-30 min,188.48,,Envío Gratis,frappuccino_mocha,Frappuccino Mocha Grande,109.43,126.79,True
+rappi,2,"Av. Paseo de la Reforma 222, Juárez",centro,alto,mcdonalds,McDonald's,2026-03-22T15:22:35.386211,True,0.0,9.33,25-32 min,435.76,,Envío Gratis,big_mac,Big Mac,120.0,,True
+rappi,2,"Av. Paseo de la Reforma 222, Juárez",centro,alto,mcdonalds,McDonald's,2026-03-22T15:22:35.386211,True,0.0,9.33,25-32 min,435.76,,Envío Gratis,mctrio_big_mac,McTrio Big Mac,185.7,,True
+rappi,2,"Av. Paseo de la Reforma 222, Juárez",centro,alto,mcdonalds,McDonald's,2026-03-22T15:22:35.386211,True,0.0,9.33,25-32 min,435.76,,Envío Gratis,mcnuggets_10,McNuggets 10 pzas,120.73,,True
+rappi,2,"Av. Paseo de la Reforma 222, Juárez",centro,alto,burger_king,Burger King,2026-03-22T15:22:35.386211,True,25.69,8.2,20-36 min,193.28,,2x1 en combos,whopper,Whopper,103.56,,False
+rappi,2,"Av. Paseo de la Reforma 222, Juárez",centro,alto,burger_king,Burger King,2026-03-22T15:22:35.386211,True,25.69,8.2,20-36 min,193.28,,2x1 en combos,combo_whopper,Combo Whopper,159.39,,True
+rappi,2,"Av. Paseo de la Reforma 222, Juárez",centro,alto,starbucks,Starbucks,2026-03-22T15:22:35.386211,True,19.89,8.35,23-34 min,214.59,,,caffe_americano,Caffe Americano Grande,76.11,,True
+rappi,2,"Av. Paseo de la Reforma 222, Juárez",centro,alto,starbucks,Starbucks,2026-03-22T15:22:35.386211,True,19.89,8.35,23-34 min,214.59,,,frappuccino_mocha,Frappuccino Mocha Grande,110.24,,True
+rappi,3,"Av. Insurgentes Sur 1602, Crédito Constructor",sur,alto,mcdonalds,McDonald's,2026-03-22T15:22:35.386211,True,30.12,8.79,27-43 min,349.52,,$50 de descuento,big_mac,Big Mac,115.41,,False
+rappi,3,"Av. Insurgentes Sur 1602, Crédito Constructor",sur,alto,mcdonalds,McDonald's,2026-03-22T15:22:35.386211,True,30.12,8.79,27-43 min,349.52,,$50 de descuento,mctrio_big_mac,McTrio Big Mac,181.15,,True
+rappi,3,"Av. Insurgentes Sur 1602, Crédito Constructor",sur,alto,mcdonalds,McDonald's,2026-03-22T15:22:35.386211,True,30.12,8.79,27-43 min,349.52,,$50 de descuento,mcnuggets_10,McNuggets 10 pzas,129.46,146.55,True
+rappi,3,"Av. Insurgentes Sur 1602, Crédito Constructor",sur,alto,burger_king,Burger King,2026-03-22T15:22:35.386211,True,24.49,8.88,24-43 min,289.27,,,whopper,Whopper,98.87,,True
+rappi,3,"Av. Insurgentes Sur 1602, Crédito Constructor",sur,alto,burger_king,Burger King,2026-03-22T15:22:35.386211,True,24.49,8.88,24-43 min,289.27,,,combo_whopper,Combo Whopper,157.03,,True
+rappi,3,"Av. Insurgentes Sur 1602, Crédito Constructor",sur,alto,starbucks,Starbucks,2026-03-22T15:22:35.386211,True,34.26,9.76,29-40 min,226.97,,,caffe_americano,Caffe Americano Grande,72.62,,True
+rappi,3,"Av. Insurgentes Sur 1602, Crédito Constructor",sur,alto,starbucks,Starbucks,2026-03-22T15:22:35.386211,True,34.26,9.76,29-40 min,226.97,,,frappuccino_mocha,Frappuccino Mocha Grande,110.33,129.61,True
+rappi,4,"Calz. de Tlalpan 1640, Country Club",sur,alto,mcdonalds,McDonald's,2026-03-22T15:22:35.386211,True,0.0,9.06,30-42 min,424.68,,Envío Gratis,big_mac,Big Mac,112.88,,True
+rappi,4,"Calz. de Tlalpan 1640, Country Club",sur,alto,mcdonalds,McDonald's,2026-03-22T15:22:35.386211,True,0.0,9.06,30-42 min,424.68,,Envío Gratis,mctrio_big_mac,McTrio Big Mac,183.05,,True
+rappi,4,"Calz. de Tlalpan 1640, Country Club",sur,alto,mcdonalds,McDonald's,2026-03-22T15:22:35.386211,True,0.0,9.06,30-42 min,424.68,,Envío Gratis,mcnuggets_10,McNuggets 10 pzas,119.69,,True
+rappi,4,"Calz. de Tlalpan 1640, Country Club",sur,alto,burger_king,Burger King,2026-03-22T15:22:35.386211,True,31.47,8.82,25-42 min,203.45,,,whopper,Whopper,104.24,,False
+rappi,4,"Calz. de Tlalpan 1640, Country Club",sur,alto,burger_king,Burger King,2026-03-22T15:22:35.386211,True,31.47,8.82,25-42 min,203.45,,,combo_whopper,Combo Whopper,163.16,,True
+rappi,4,"Calz. de Tlalpan 1640, Country Club",sur,alto,starbucks,Starbucks,2026-03-22T15:22:35.386211,True,23.98,8.16,28-38 min,217.06,,Envío gratis en tu primera compra,caffe_americano,Caffe Americano Grande,73.69,81.37,True
+rappi,4,"Calz. de Tlalpan 1640, Country Club",sur,alto,starbucks,Starbucks,2026-03-22T15:22:35.386211,True,23.98,8.16,28-38 min,217.06,,Envío gratis en tu primera compra,frappuccino_mocha,Frappuccino Mocha Grande,111.23,138.1,True
+rappi,5,"Av. Insurgentes Norte 1500, Tepeyac",norte,medio,mcdonalds,McDonald's,2026-03-22T15:22:35.386211,True,31.48,9.41,35-41 min,439.71,,20% en tu primer pedido,big_mac,Big Mac,104.99,,True
+rappi,5,"Av. Insurgentes Norte 1500, Tepeyac",norte,medio,mcdonalds,McDonald's,2026-03-22T15:22:35.386211,True,31.48,9.41,35-41 min,439.71,,20% en tu primer pedido,mctrio_big_mac,McTrio Big Mac,178.51,,True
+rappi,5,"Av. Insurgentes Norte 1500, Tepeyac",norte,medio,mcdonalds,McDonald's,2026-03-22T15:22:35.386211,True,31.48,9.41,35-41 min,439.71,,20% en tu primer pedido,mcnuggets_10,McNuggets 10 pzas,115.32,136.79,True
+rappi,5,"Av. Insurgentes Norte 1500, Tepeyac",norte,medio,burger_king,Burger King,2026-03-22T15:22:35.386211,True,26.48,9.55,26-40 min,275.44,,,whopper,Whopper,95.13,114.85,True
+rappi,5,"Av. Insurgentes Norte 1500, Tepeyac",norte,medio,burger_king,Burger King,2026-03-22T15:22:35.386211,True,26.48,9.55,26-40 min,275.44,,,combo_whopper,Combo Whopper,144.28,,True
+rappi,5,"Av. Insurgentes Norte 1500, Tepeyac",norte,medio,starbucks,Starbucks,2026-03-22T15:22:35.386211,True,0.0,8.4,31-44 min,180.93,,Envío Gratis,caffe_americano,Caffe Americano Grande,68.51,85.69,True
+rappi,5,"Av. Insurgentes Norte 1500, Tepeyac",norte,medio,starbucks,Starbucks,2026-03-22T15:22:35.386211,True,0.0,8.4,31-44 min,180.93,,Envío Gratis,frappuccino_mocha,Frappuccino Mocha Grande,104.02,,True
+rappi,6,"Calz. Vallejo 1090, Nueva Industrial Vallejo",norte,bajo,mcdonalds,McDonald's,2026-03-22T15:22:35.386211,True,34.91,8.21,25-49 min,428.86,,,big_mac,Big Mac,101.33,,True
+rappi,6,"Calz. Vallejo 1090, Nueva Industrial Vallejo",norte,bajo,mcdonalds,McDonald's,2026-03-22T15:22:35.386211,True,34.91,8.21,25-49 min,428.86,,,mctrio_big_mac,McTrio Big Mac,174.87,,True
+rappi,6,"Calz. Vallejo 1090, Nueva Industrial Vallejo",norte,bajo,mcdonalds,McDonald's,2026-03-22T15:22:35.386211,True,34.91,8.21,25-49 min,428.86,,,mcnuggets_10,McNuggets 10 pzas,109.54,,True
+rappi,6,"Calz. Vallejo 1090, Nueva Industrial Vallejo",norte,bajo,burger_king,Burger King,2026-03-22T15:22:35.386211,False,,,,,Tienda 'Burger King' no disponible en esta zona,,,,,,
+rappi,6,"Calz. Vallejo 1090, Nueva Industrial Vallejo",norte,bajo,starbucks,Starbucks,2026-03-22T15:22:35.386211,True,37.53,9.13,25-49 min,207.48,,$50 de descuento,caffe_americano,Caffe Americano Grande,65.37,,True
+rappi,6,"Calz. Vallejo 1090, Nueva Industrial Vallejo",norte,bajo,starbucks,Starbucks,2026-03-22T15:22:35.386211,True,37.53,9.13,25-49 min,207.48,,$50 de descuento,frappuccino_mocha,Frappuccino Mocha Grande,95.45,121.45,True
+rappi,7,"Calz. Ignacio Zaragoza 1700, Ejército de Oriente",oriente,bajo,mcdonalds,McDonald's,2026-03-22T15:22:35.386211,True,44.27,8.12,39-46 min,320.93,,2x1 en combos,big_mac,Big Mac,101.65,,True
+rappi,7,"Calz. Ignacio Zaragoza 1700, Ejército de Oriente",oriente,bajo,mcdonalds,McDonald's,2026-03-22T15:22:35.386211,True,44.27,8.12,39-46 min,320.93,,2x1 en combos,mctrio_big_mac,McTrio Big Mac,166.89,,True
+rappi,7,"Calz. Ignacio Zaragoza 1700, Ejército de Oriente",oriente,bajo,mcdonalds,McDonald's,2026-03-22T15:22:35.386211,True,44.27,8.12,39-46 min,320.93,,2x1 en combos,mcnuggets_10,McNuggets 10 pzas,114.69,,False
+rappi,7,"Calz. Ignacio Zaragoza 1700, Ejército de Oriente",oriente,bajo,burger_king,Burger King,2026-03-22T15:22:35.386211,True,38.35,8.64,40-53 min,275.51,,$50 de descuento,whopper,Whopper,90.59,,True
+rappi,7,"Calz. Ignacio Zaragoza 1700, Ejército de Oriente",oriente,bajo,burger_king,Burger King,2026-03-22T15:22:35.386211,True,38.35,8.64,40-53 min,275.51,,$50 de descuento,combo_whopper,Combo Whopper,137.93,,True
+rappi,7,"Calz. Ignacio Zaragoza 1700, Ejército de Oriente",oriente,bajo,starbucks,Starbucks,2026-03-22T15:22:35.386211,True,39.28,9.39,40-49 min,214.1,,,caffe_americano,Caffe Americano Grande,69.52,,True
+rappi,7,"Calz. Ignacio Zaragoza 1700, Ejército de Oriente",oriente,bajo,starbucks,Starbucks,2026-03-22T15:22:35.386211,True,39.28,9.39,40-49 min,214.1,,,frappuccino_mocha,Frappuccino Mocha Grande,95.91,116.11,True
+rappi,8,"Eje 6 Sur, Leyes de Reforma",oriente,bajo,mcdonalds,McDonald's,2026-03-22T15:22:35.386211,True,38.62,8.3,32-53 min,435.47,,20% en tu primer pedido,big_mac,Big Mac,107.78,132.23,True
+rappi,8,"Eje 6 Sur, Leyes de Reforma",oriente,bajo,mcdonalds,McDonald's,2026-03-22T15:22:35.386211,True,38.62,8.3,32-53 min,435.47,,20% en tu primer pedido,mctrio_big_mac,McTrio Big Mac,162.3,,True
+rappi,8,"Eje 6 Sur, Leyes de Reforma",oriente,bajo,mcdonalds,McDonald's,2026-03-22T15:22:35.386211,True,38.62,8.3,32-53 min,435.47,,20% en tu primer pedido,mcnuggets_10,McNuggets 10 pzas,118.47,140.79,True
+rappi,8,"Eje 6 Sur, Leyes de Reforma",oriente,bajo,burger_king,Burger King,2026-03-22T15:22:35.386211,True,0.0,8.55,38-51 min,245.03,,Envío Gratis,whopper,Whopper,90.74,105.41,True
+rappi,8,"Eje 6 Sur, Leyes de Reforma",oriente,bajo,burger_king,Burger King,2026-03-22T15:22:35.386211,True,0.0,8.55,38-51 min,245.03,,Envío Gratis,combo_whopper,Combo Whopper,145.74,,True
+rappi,8,"Eje 6 Sur, Leyes de Reforma",oriente,bajo,starbucks,Starbucks,2026-03-22T15:22:35.386211,True,44.1,9.51,40-48 min,227.66,,Envío Gratis,caffe_americano,Caffe Americano Grande,71.31,,True
+rappi,8,"Eje 6 Sur, Leyes de Reforma",oriente,bajo,starbucks,Starbucks,2026-03-22T15:22:35.386211,True,44.1,9.51,40-48 min,227.66,,Envío Gratis,frappuccino_mocha,Frappuccino Mocha Grande,102.74,121.49,True
+rappi,9,"Av. Santa Fe 440, Santa Fe",poniente,alto,mcdonalds,McDonald's,2026-03-22T15:22:35.386211,True,0.0,8.6,21-37 min,443.17,,Envío Gratis,big_mac,Big Mac,109.17,,True
+rappi,9,"Av. Santa Fe 440, Santa Fe",poniente,alto,mcdonalds,McDonald's,2026-03-22T15:22:35.386211,True,0.0,8.6,21-37 min,443.17,,Envío Gratis,mctrio_big_mac,McTrio Big Mac,195.81,,True
+rappi,9,"Av. Santa Fe 440, Santa Fe",poniente,alto,mcdonalds,McDonald's,2026-03-22T15:22:35.386211,True,0.0,8.6,21-37 min,443.17,,Envío Gratis,mcnuggets_10,McNuggets 10 pzas,129.59,,True
+rappi,9,"Av. Santa Fe 440, Santa Fe",poniente,alto,burger_king,Burger King,2026-03-22T15:22:35.386211,True,0.0,8.58,23-37 min,159.01,,Envío Gratis,whopper,Whopper,108.95,,False
+rappi,9,"Av. Santa Fe 440, Santa Fe",poniente,alto,burger_king,Burger King,2026-03-22T15:22:35.386211,True,0.0,8.58,23-37 min,159.01,,Envío Gratis,combo_whopper,Combo Whopper,150.43,,True
+rappi,9,"Av. Santa Fe 440, Santa Fe",poniente,alto,starbucks,Starbucks,2026-03-22T15:22:35.386211,True,20.9,9.77,27-35 min,218.16,,,caffe_americano,Caffe Americano Grande,76.4,,True
+rappi,9,"Av. Santa Fe 440, Santa Fe",poniente,alto,starbucks,Starbucks,2026-03-22T15:22:35.386211,True,20.9,9.77,27-35 min,218.16,,,frappuccino_mocha,Frappuccino Mocha Grande,111.09,,True
+rappi,10,"Av. Revolución 1500, Guadalupe Inn",poniente,medio,mcdonalds,McDonald's,2026-03-22T15:22:35.386211,True,23.97,8.33,23-42 min,445.05,,,big_mac,Big Mac,110.79,,True
+rappi,10,"Av. Revolución 1500, Guadalupe Inn",poniente,medio,mcdonalds,McDonald's,2026-03-22T15:22:35.386211,True,23.97,8.33,23-42 min,445.05,,,mctrio_big_mac,McTrio Big Mac,185.23,,True
+rappi,10,"Av. Revolución 1500, Guadalupe Inn",poniente,medio,mcdonalds,McDonald's,2026-03-22T15:22:35.386211,True,23.97,8.33,23-42 min,445.05,,,mcnuggets_10,McNuggets 10 pzas,116.73,,True
+rappi,10,"Av. Revolución 1500, Guadalupe Inn",poniente,medio,burger_king,Burger King,2026-03-22T15:22:35.386211,True,27.21,8.68,27-35 min,281.65,,,whopper,Whopper,99.68,,True
+rappi,10,"Av. Revolución 1500, Guadalupe Inn",poniente,medio,burger_king,Burger King,2026-03-22T15:22:35.386211,True,27.21,8.68,27-35 min,281.65,,,combo_whopper,Combo Whopper,146.08,,True
+rappi,10,"Av. Revolución 1500, Guadalupe Inn",poniente,medio,starbucks,Starbucks,2026-03-22T15:22:35.386211,True,21.85,9.81,21-35 min,209.7,,,caffe_americano,Caffe Americano Grande,75.31,,True
+rappi,10,"Av. Revolución 1500, Guadalupe Inn",poniente,medio,starbucks,Starbucks,2026-03-22T15:22:35.386211,True,21.85,9.81,21-35 min,209.7,,,frappuccino_mocha,Frappuccino Mocha Grande,102.73,,True
+uber_eats,1,"Eje Central Lázaro Cárdenas 26, Centro Histórico",centro,medio,mcdonalds,McDonald's,2026-03-22T15:22:35.386211,True,26.88,11.15,11-31 min,467.83,,"Spend $200, Save $40",big_mac,Big Mac,109.78,,True
+uber_eats,1,"Eje Central Lázaro Cárdenas 26, Centro Histórico",centro,medio,mcdonalds,McDonald's,2026-03-22T15:22:35.386211,True,26.88,11.15,11-31 min,467.83,,"Spend $200, Save $40",mctrio_big_mac,McTrio Big Mac,194.07,,True
+uber_eats,1,"Eje Central Lázaro Cárdenas 26, Centro Histórico",centro,medio,mcdonalds,McDonald's,2026-03-22T15:22:35.386211,True,26.88,11.15,11-31 min,467.83,,"Spend $200, Save $40",mcnuggets_10,McNuggets 10 pzas,125.95,,True
+uber_eats,1,"Eje Central Lázaro Cárdenas 26, Centro Histórico",centro,medio,burger_king,Burger King,2026-03-22T15:22:35.386211,True,28.66,11.56,17-34 min,295.14,,,whopper,Whopper,105.6,,True
+uber_eats,1,"Eje Central Lázaro Cárdenas 26, Centro Histórico",centro,medio,burger_king,Burger King,2026-03-22T15:22:35.386211,True,28.66,11.56,17-34 min,295.14,,,combo_whopper,Combo Whopper,149.32,,True
+uber_eats,1,"Eje Central Lázaro Cárdenas 26, Centro Histórico",centro,medio,starbucks,Starbucks,2026-03-22T15:22:35.386211,True,30.82,12.82,18-32 min,229.25,,,caffe_americano,Caffe Americano Grande,77.43,,True
+uber_eats,1,"Eje Central Lázaro Cárdenas 26, Centro Histórico",centro,medio,starbucks,Starbucks,2026-03-22T15:22:35.386211,True,30.82,12.82,18-32 min,229.25,,,frappuccino_mocha,Frappuccino Mocha Grande,108.18,,True
+uber_eats,2,"Av. Paseo de la Reforma 222, Juárez",centro,alto,mcdonalds,McDonald's,2026-03-22T15:22:35.386211,True,23.12,11.78,16-25 min,473.14,,Buy 1 Get 1,big_mac,Big Mac,115.65,,True
+uber_eats,2,"Av. Paseo de la Reforma 222, Juárez",centro,alto,mcdonalds,McDonald's,2026-03-22T15:22:35.386211,True,23.12,11.78,16-25 min,473.14,,Buy 1 Get 1,mctrio_big_mac,McTrio Big Mac,194.87,,True
+uber_eats,2,"Av. Paseo de la Reforma 222, Juárez",centro,alto,mcdonalds,McDonald's,2026-03-22T15:22:35.386211,True,23.12,11.78,16-25 min,473.14,,Buy 1 Get 1,mcnuggets_10,McNuggets 10 pzas,127.72,,True
+uber_eats,2,"Av. Paseo de la Reforma 222, Juárez",centro,alto,burger_king,Burger King,2026-03-22T15:22:35.386211,True,32.96,11.52,16-33 min,326.65,,,whopper,Whopper,113.22,,True
+uber_eats,2,"Av. Paseo de la Reforma 222, Juárez",centro,alto,burger_king,Burger King,2026-03-22T15:22:35.386211,True,32.96,11.52,16-33 min,326.65,,,combo_whopper,Combo Whopper,168.95,,True
+uber_eats,2,"Av. Paseo de la Reforma 222, Juárez",centro,alto,starbucks,Starbucks,2026-03-22T15:22:35.386211,True,26.93,11.2,12-34 min,237.73,,,caffe_americano,Caffe Americano Grande,82.75,,True
+uber_eats,2,"Av. Paseo de la Reforma 222, Juárez",centro,alto,starbucks,Starbucks,2026-03-22T15:22:35.386211,True,26.93,11.2,12-34 min,237.73,,,frappuccino_mocha,Frappuccino Mocha Grande,116.85,136.39,True
+uber_eats,3,"Av. Insurgentes Sur 1602, Crédito Constructor",sur,alto,mcdonalds,McDonald's,2026-03-22T15:22:35.386211,False,,,,,Tienda 'McDonald's' no disponible en esta zona,,,,,,
+uber_eats,3,"Av. Insurgentes Sur 1602, Crédito Constructor",sur,alto,burger_king,Burger King,2026-03-22T15:22:35.386211,True,34.37,11.61,19-36 min,315.6,,Envío Gratis,whopper,Whopper,112.05,132.86,True
+uber_eats,3,"Av. Insurgentes Sur 1602, Crédito Constructor",sur,alto,burger_king,Burger King,2026-03-22T15:22:35.386211,True,34.37,11.61,19-36 min,315.6,,Envío Gratis,combo_whopper,Combo Whopper,157.57,,True
+uber_eats,3,"Av. Insurgentes Sur 1602, Crédito Constructor",sur,alto,starbucks,Starbucks,2026-03-22T15:22:35.386211,True,28.43,11.39,24-32 min,236.29,,Buy 1 Get 1,caffe_americano,Caffe Americano Grande,83.94,108.31,True
+uber_eats,3,"Av. Insurgentes Sur 1602, Crédito Constructor",sur,alto,starbucks,Starbucks,2026-03-22T15:22:35.386211,True,28.43,11.39,24-32 min,236.29,,Buy 1 Get 1,frappuccino_mocha,Frappuccino Mocha Grande,112.53,,True
+uber_eats,4,"Calz. de Tlalpan 1640, Country Club",sur,alto,mcdonalds,McDonald's,2026-03-22T15:22:35.386211,True,29.51,10.86,25-36 min,365.64,,,big_mac,Big Mac,121.52,,True
+uber_eats,4,"Calz. de Tlalpan 1640, Country Club",sur,alto,mcdonalds,McDonald's,2026-03-22T15:22:35.386211,True,29.51,10.86,25-36 min,365.64,,,mctrio_big_mac,McTrio Big Mac,203.75,248.87,True
+uber_eats,4,"Calz. de Tlalpan 1640, Country Club",sur,alto,mcdonalds,McDonald's,2026-03-22T15:22:35.386211,True,29.51,10.86,25-36 min,365.64,,,mcnuggets_10,McNuggets 10 pzas,126.19,,False
+uber_eats,4,"Calz. de Tlalpan 1640, Country Club",sur,alto,burger_king,Burger King,2026-03-22T15:22:35.386211,True,36.41,11.09,15-35 min,309.35,,,whopper,Whopper,105.58,,True
+uber_eats,4,"Calz. de Tlalpan 1640, Country Club",sur,alto,burger_king,Burger King,2026-03-22T15:22:35.386211,True,36.41,11.09,15-35 min,309.35,,,combo_whopper,Combo Whopper,156.27,,True
+uber_eats,4,"Calz. de Tlalpan 1640, Country Club",sur,alto,starbucks,Starbucks,2026-03-22T15:22:35.386211,True,33.07,12.94,17-36 min,241.04,,"Spend $200, Save $40",caffe_americano,Caffe Americano Grande,78.37,,True
+uber_eats,4,"Calz. de Tlalpan 1640, Country Club",sur,alto,starbucks,Starbucks,2026-03-22T15:22:35.386211,True,33.07,12.94,17-36 min,241.04,,"Spend $200, Save $40",frappuccino_mocha,Frappuccino Mocha Grande,116.66,,True
+uber_eats,5,"Av. Insurgentes Norte 1500, Tepeyac",norte,medio,mcdonalds,McDonald's,2026-03-22T15:22:35.386211,False,,,,,Tienda 'McDonald's' no disponible en esta zona,,,,,,
+uber_eats,5,"Av. Insurgentes Norte 1500, Tepeyac",norte,medio,burger_king,Burger King,2026-03-22T15:22:35.386211,True,0.0,12.79,27-38 min,275.03,,Envío Gratis,whopper,Whopper,108.24,,True
+uber_eats,5,"Av. Insurgentes Norte 1500, Tepeyac",norte,medio,burger_king,Burger King,2026-03-22T15:22:35.386211,True,0.0,12.79,27-38 min,275.03,,Envío Gratis,combo_whopper,Combo Whopper,154.0,,True
+uber_eats,5,"Av. Insurgentes Norte 1500, Tepeyac",norte,medio,starbucks,Starbucks,2026-03-22T15:22:35.386211,True,34.78,11.47,24-43 min,235.6,,$0 delivery fee,caffe_americano,Caffe Americano Grande,79.31,,True
+uber_eats,5,"Av. Insurgentes Norte 1500, Tepeyac",norte,medio,starbucks,Starbucks,2026-03-22T15:22:35.386211,True,34.78,11.47,24-43 min,235.6,,$0 delivery fee,frappuccino_mocha,Frappuccino Mocha Grande,110.04,,True
+uber_eats,6,"Calz. Vallejo 1090, Nueva Industrial Vallejo",norte,bajo,mcdonalds,McDonald's,2026-03-22T15:22:35.386211,True,35.52,12.2,28-40 min,464.57,,,big_mac,Big Mac,111.65,,True
+uber_eats,6,"Calz. Vallejo 1090, Nueva Industrial Vallejo",norte,bajo,mcdonalds,McDonald's,2026-03-22T15:22:35.386211,True,35.52,12.2,28-40 min,464.57,,,mctrio_big_mac,McTrio Big Mac,182.97,,True
+uber_eats,6,"Calz. Vallejo 1090, Nueva Industrial Vallejo",norte,bajo,mcdonalds,McDonald's,2026-03-22T15:22:35.386211,True,35.52,12.2,28-40 min,464.57,,,mcnuggets_10,McNuggets 10 pzas,122.23,139.87,True
+uber_eats,6,"Calz. Vallejo 1090, Nueva Industrial Vallejo",norte,bajo,burger_king,Burger King,2026-03-22T15:22:35.386211,True,0.0,12.63,23-42 min,254.28,,Envío Gratis; Buy 1 Get 1,whopper,Whopper,98.06,,True
+uber_eats,6,"Calz. Vallejo 1090, Nueva Industrial Vallejo",norte,bajo,burger_king,Burger King,2026-03-22T15:22:35.386211,True,0.0,12.63,23-42 min,254.28,,Envío Gratis; Buy 1 Get 1,combo_whopper,Combo Whopper,143.59,163.48,True
+uber_eats,6,"Calz. Vallejo 1090, Nueva Industrial Vallejo",norte,bajo,starbucks,Starbucks,2026-03-22T15:22:35.386211,False,,,,,Tienda 'Starbucks' no disponible en esta zona,,,,,,
+uber_eats,7,"Calz. Ignacio Zaragoza 1700, Ejército de Oriente",oriente,bajo,mcdonalds,McDonald's,2026-03-22T15:22:35.386211,False,,,,,Tienda 'McDonald's' no disponible en esta zona,,,,,,
+uber_eats,7,"Calz. Ignacio Zaragoza 1700, Ejército de Oriente",oriente,bajo,burger_king,Burger King,2026-03-22T15:22:35.386211,True,53.58,12.33,26-40 min,306.02,,,whopper,Whopper,98.36,,True
+uber_eats,7,"Calz. Ignacio Zaragoza 1700, Ejército de Oriente",oriente,bajo,burger_king,Burger King,2026-03-22T15:22:35.386211,True,53.58,12.33,26-40 min,306.02,,,combo_whopper,Combo Whopper,141.75,157.47,True
+uber_eats,7,"Calz. Ignacio Zaragoza 1700, Ejército de Oriente",oriente,bajo,starbucks,Starbucks,2026-03-22T15:22:35.386211,True,0.0,12.31,27-49 min,118.47,,Envío Gratis,caffe_americano,Caffe Americano Grande,73.66,81.78,False
+uber_eats,7,"Calz. Ignacio Zaragoza 1700, Ejército de Oriente",oriente,bajo,starbucks,Starbucks,2026-03-22T15:22:35.386211,True,0.0,12.31,27-49 min,118.47,,Envío Gratis,frappuccino_mocha,Frappuccino Mocha Grande,106.16,,True
+uber_eats,8,"Eje 6 Sur, Leyes de Reforma",oriente,bajo,mcdonalds,McDonald's,2026-03-22T15:22:35.386211,True,47.11,11.83,25-49 min,464.05,,,big_mac,Big Mac,106.5,,True
+uber_eats,8,"Eje 6 Sur, Leyes de Reforma",oriente,bajo,mcdonalds,McDonald's,2026-03-22T15:22:35.386211,True,47.11,11.83,25-49 min,464.05,,,mctrio_big_mac,McTrio Big Mac,181.28,,True
+uber_eats,8,"Eje 6 Sur, Leyes de Reforma",oriente,bajo,mcdonalds,McDonald's,2026-03-22T15:22:35.386211,True,47.11,11.83,25-49 min,464.05,,,mcnuggets_10,McNuggets 10 pzas,117.33,,True
+uber_eats,8,"Eje 6 Sur, Leyes de Reforma",oriente,bajo,burger_king,Burger King,2026-03-22T15:22:35.386211,True,39.25,11.78,32-44 min,294.48,,15% off,whopper,Whopper,102.37,,True
+uber_eats,8,"Eje 6 Sur, Leyes de Reforma",oriente,bajo,burger_king,Burger King,2026-03-22T15:22:35.386211,True,39.25,11.78,32-44 min,294.48,,15% off,combo_whopper,Combo Whopper,141.08,,True
+uber_eats,8,"Eje 6 Sur, Leyes de Reforma",oriente,bajo,starbucks,Starbucks,2026-03-22T15:22:35.386211,True,48.43,13.04,33-43 min,247.98,,,caffe_americano,Caffe Americano Grande,75.6,,True
+uber_eats,8,"Eje 6 Sur, Leyes de Reforma",oriente,bajo,starbucks,Starbucks,2026-03-22T15:22:35.386211,True,48.43,13.04,33-43 min,247.98,,,frappuccino_mocha,Frappuccino Mocha Grande,110.91,,True
+uber_eats,9,"Av. Santa Fe 440, Santa Fe",poniente,alto,mcdonalds,McDonald's,2026-03-22T15:22:35.386211,False,,,,,Tienda 'McDonald's' no disponible en esta zona,,,,,,
+uber_eats,9,"Av. Santa Fe 440, Santa Fe",poniente,alto,burger_king,Burger King,2026-03-22T15:22:35.386211,True,33.88,12.48,20-35 min,315.76,,,whopper,Whopper,105.52,122.56,True
+uber_eats,9,"Av. Santa Fe 440, Santa Fe",poniente,alto,burger_king,Burger King,2026-03-22T15:22:35.386211,True,33.88,12.48,20-35 min,315.76,,,combo_whopper,Combo Whopper,163.88,,True
+uber_eats,9,"Av. Santa Fe 440, Santa Fe",poniente,alto,starbucks,Starbucks,2026-03-22T15:22:35.386211,True,32.45,13.08,22-31 min,238.32,,,caffe_americano,Caffe Americano Grande,78.13,,True
+uber_eats,9,"Av. Santa Fe 440, Santa Fe",poniente,alto,starbucks,Starbucks,2026-03-22T15:22:35.386211,True,32.45,13.08,22-31 min,238.32,,,frappuccino_mocha,Frappuccino Mocha Grande,114.66,148.18,True
+uber_eats,10,"Av. Revolución 1500, Guadalupe Inn",poniente,medio,mcdonalds,McDonald's,2026-03-22T15:22:35.386211,True,0.0,11.57,14-32 min,436.57,,Envío Gratis,big_mac,Big Mac,111.26,,True
+uber_eats,10,"Av. Revolución 1500, Guadalupe Inn",poniente,medio,mcdonalds,McDonald's,2026-03-22T15:22:35.386211,True,0.0,11.57,14-32 min,436.57,,Envío Gratis,mctrio_big_mac,McTrio Big Mac,184.81,,True
+uber_eats,10,"Av. Revolución 1500, Guadalupe Inn",poniente,medio,mcdonalds,McDonald's,2026-03-22T15:22:35.386211,True,0.0,11.57,14-32 min,436.57,,Envío Gratis,mcnuggets_10,McNuggets 10 pzas,128.93,,True
+uber_eats,10,"Av. Revolución 1500, Guadalupe Inn",poniente,medio,burger_king,Burger King,2026-03-22T15:22:35.386211,True,34.93,12.88,12-37 min,302.34,,,whopper,Whopper,106.71,,True
+uber_eats,10,"Av. Revolución 1500, Guadalupe Inn",poniente,medio,burger_king,Burger King,2026-03-22T15:22:35.386211,True,34.93,12.88,12-37 min,302.34,,,combo_whopper,Combo Whopper,147.82,170.06,True
+uber_eats,10,"Av. Revolución 1500, Guadalupe Inn",poniente,medio,starbucks,Starbucks,2026-03-22T15:22:35.386211,True,28.56,11.11,19-28 min,226.17,,"Spend $200, Save $40",caffe_americano,Caffe Americano Grande,74.52,,True
+uber_eats,10,"Av. Revolución 1500, Guadalupe Inn",poniente,medio,starbucks,Starbucks,2026-03-22T15:22:35.386211,True,28.56,11.11,19-28 min,226.17,,"Spend $200, Save $40",frappuccino_mocha,Frappuccino Mocha Grande,111.98,,True
+didi_food,1,"Eje Central Lázaro Cárdenas 26, Centro Histórico",centro,medio,mcdonalds,McDonald's,2026-03-22T15:22:35.386211,True,17.23,7.61,24-41 min,415.98,,,big_mac,Big Mac,107.2,,True
+didi_food,1,"Eje Central Lázaro Cárdenas 26, Centro Histórico",centro,medio,mcdonalds,McDonald's,2026-03-22T15:22:35.386211,True,17.23,7.61,24-41 min,415.98,,,mctrio_big_mac,McTrio Big Mac,173.39,,True
+didi_food,1,"Eje Central Lázaro Cárdenas 26, Centro Histórico",centro,medio,mcdonalds,McDonald's,2026-03-22T15:22:35.386211,True,17.23,7.61,24-41 min,415.98,,,mcnuggets_10,McNuggets 10 pzas,110.55,,True
+didi_food,1,"Eje Central Lázaro Cárdenas 26, Centro Histórico",centro,medio,burger_king,Burger King,2026-03-22T15:22:35.386211,False,,,,,Tienda 'Burger King' no disponible en esta zona,,,,,,
+didi_food,1,"Eje Central Lázaro Cárdenas 26, Centro Histórico",centro,medio,starbucks,Starbucks,2026-03-22T15:22:35.386211,True,18.21,7.41,28-39 min,124.7,,,caffe_americano,Caffe Americano Grande,68.35,,False
+didi_food,1,"Eje Central Lázaro Cárdenas 26, Centro Histórico",centro,medio,starbucks,Starbucks,2026-03-22T15:22:35.386211,True,18.21,7.41,28-39 min,124.7,,,frappuccino_mocha,Frappuccino Mocha Grande,99.08,,True
+didi_food,2,"Av. Paseo de la Reforma 222, Juárez",centro,alto,mcdonalds,McDonald's,2026-03-22T15:22:35.386211,True,18.57,6.56,29-41 min,330.07,,Cupón $40 OFF,big_mac,Big Mac,108.03,,False
+didi_food,2,"Av. Paseo de la Reforma 222, Juárez",centro,alto,mcdonalds,McDonald's,2026-03-22T15:22:35.386211,True,18.57,6.56,29-41 min,330.07,,Cupón $40 OFF,mctrio_big_mac,McTrio Big Mac,183.56,221.69,True
+didi_food,2,"Av. Paseo de la Reforma 222, Juárez",centro,alto,mcdonalds,McDonald's,2026-03-22T15:22:35.386211,True,18.57,6.56,29-41 min,330.07,,Cupón $40 OFF,mcnuggets_10,McNuggets 10 pzas,121.38,,True
+didi_food,2,"Av. Paseo de la Reforma 222, Juárez",centro,alto,burger_king,Burger King,2026-03-22T15:22:35.386211,True,0.0,6.99,28-44 min,259.7,,Envío Gratis,whopper,Whopper,102.19,,True
+didi_food,2,"Av. Paseo de la Reforma 222, Juárez",centro,alto,burger_king,Burger King,2026-03-22T15:22:35.386211,True,0.0,6.99,28-44 min,259.7,,Envío Gratis,combo_whopper,Combo Whopper,150.52,,True
+didi_food,2,"Av. Paseo de la Reforma 222, Juárez",centro,alto,starbucks,Starbucks,2026-03-22T15:22:35.386211,True,16.6,7.39,29-41 min,97.85,,,caffe_americano,Caffe Americano Grande,73.86,94.7,True
+didi_food,2,"Av. Paseo de la Reforma 222, Juárez",centro,alto,starbucks,Starbucks,2026-03-22T15:22:35.386211,True,16.6,7.39,29-41 min,97.85,,,frappuccino_mocha,Frappuccino Mocha Grande,100.25,,False
+didi_food,3,"Av. Insurgentes Sur 1602, Crédito Constructor",sur,alto,mcdonalds,McDonald's,2026-03-22T15:22:35.386211,True,29.21,7.7,31-41 min,456.67,,,big_mac,Big Mac,114.13,,True
+didi_food,3,"Av. Insurgentes Sur 1602, Crédito Constructor",sur,alto,mcdonalds,McDonald's,2026-03-22T15:22:35.386211,True,29.21,7.7,31-41 min,456.67,,,mctrio_big_mac,McTrio Big Mac,180.38,,True
+didi_food,3,"Av. Insurgentes Sur 1602, Crédito Constructor",sur,alto,mcdonalds,McDonald's,2026-03-22T15:22:35.386211,True,29.21,7.7,31-41 min,456.67,,,mcnuggets_10,McNuggets 10 pzas,125.25,139.49,True
+didi_food,3,"Av. Insurgentes Sur 1602, Crédito Constructor",sur,alto,burger_king,Burger King,2026-03-22T15:22:35.386211,True,22.44,6.88,27-42 min,274.67,,Super Martes 2x1,whopper,Whopper,95.77,111.08,True
+didi_food,3,"Av. Insurgentes Sur 1602, Crédito Constructor",sur,alto,burger_king,Burger King,2026-03-22T15:22:35.386211,True,22.44,6.88,27-42 min,274.67,,Super Martes 2x1,combo_whopper,Combo Whopper,149.58,175.26,True
+didi_food,3,"Av. Insurgentes Sur 1602, Crédito Constructor",sur,alto,starbucks,Starbucks,2026-03-22T15:22:35.386211,True,22.55,6.31,29-50 min,201.35,,,caffe_americano,Caffe Americano Grande,72.25,,True
+didi_food,3,"Av. Insurgentes Sur 1602, Crédito Constructor",sur,alto,starbucks,Starbucks,2026-03-22T15:22:35.386211,True,22.55,6.31,29-50 min,201.35,,,frappuccino_mocha,Frappuccino Mocha Grande,100.24,,True
+didi_food,4,"Calz. de Tlalpan 1640, Country Club",sur,alto,mcdonalds,McDonald's,2026-03-22T15:22:35.386211,True,21.07,6.83,29-44 min,453.66,,Cupón $40 OFF,big_mac,Big Mac,115.16,,True
+didi_food,4,"Calz. de Tlalpan 1640, Country Club",sur,alto,mcdonalds,McDonald's,2026-03-22T15:22:35.386211,True,21.07,6.83,29-44 min,453.66,,Cupón $40 OFF,mctrio_big_mac,McTrio Big Mac,192.24,,True
+didi_food,4,"Calz. de Tlalpan 1640, Country Club",sur,alto,mcdonalds,McDonald's,2026-03-22T15:22:35.386211,True,21.07,6.83,29-44 min,453.66,,Cupón $40 OFF,mcnuggets_10,McNuggets 10 pzas,118.36,,True
+didi_food,4,"Calz. de Tlalpan 1640, Country Club",sur,alto,burger_king,Burger King,2026-03-22T15:22:35.386211,True,29.04,6.7,34-45 min,281.53,,Descuento de bienvenida,whopper,Whopper,100.41,,True
+didi_food,4,"Calz. de Tlalpan 1640, Country Club",sur,alto,burger_king,Burger King,2026-03-22T15:22:35.386211,True,29.04,6.7,34-45 min,281.53,,Descuento de bienvenida,combo_whopper,Combo Whopper,145.38,,True
+didi_food,4,"Calz. de Tlalpan 1640, Country Club",sur,alto,starbucks,Starbucks,2026-03-22T15:22:35.386211,True,26.46,6.73,34-45 min,213.33,,,caffe_americano,Caffe Americano Grande,72.67,,True
+didi_food,4,"Calz. de Tlalpan 1640, Country Club",sur,alto,starbucks,Starbucks,2026-03-22T15:22:35.386211,True,26.46,6.73,34-45 min,213.33,,,frappuccino_mocha,Frappuccino Mocha Grande,107.47,,True
+didi_food,5,"Av. Insurgentes Norte 1500, Tepeyac",norte,medio,mcdonalds,McDonald's,2026-03-22T15:22:35.386211,True,24.83,7.45,34-50 min,250.48,,,big_mac,Big Mac,102.85,,True
+didi_food,5,"Av. Insurgentes Norte 1500, Tepeyac",norte,medio,mcdonalds,McDonald's,2026-03-22T15:22:35.386211,True,24.83,7.45,34-50 min,250.48,,,mctrio_big_mac,McTrio Big Mac,168.56,,False
+didi_food,5,"Av. Insurgentes Norte 1500, Tepeyac",norte,medio,mcdonalds,McDonald's,2026-03-22T15:22:35.386211,True,24.83,7.45,34-50 min,250.48,,,mcnuggets_10,McNuggets 10 pzas,115.35,,True
+didi_food,5,"Av. Insurgentes Norte 1500, Tepeyac",norte,medio,burger_king,Burger King,2026-03-22T15:22:35.386211,True,0.0,7.08,36-45 min,245.61,,Envío Gratis; Descuento de bienvenida,whopper,Whopper,90.97,,True
+didi_food,5,"Av. Insurgentes Norte 1500, Tepeyac",norte,medio,burger_king,Burger King,2026-03-22T15:22:35.386211,True,0.0,7.08,36-45 min,245.61,,Envío Gratis; Descuento de bienvenida,combo_whopper,Combo Whopper,147.56,,True
+didi_food,5,"Av. Insurgentes Norte 1500, Tepeyac",norte,medio,starbucks,Starbucks,2026-03-22T15:22:35.386211,True,24.57,6.34,38-50 min,202.28,,,caffe_americano,Caffe Americano Grande,69.18,,True
+didi_food,5,"Av. Insurgentes Norte 1500, Tepeyac",norte,medio,starbucks,Starbucks,2026-03-22T15:22:35.386211,True,24.57,6.34,38-50 min,202.28,,,frappuccino_mocha,Frappuccino Mocha Grande,102.19,,True
+didi_food,6,"Calz. Vallejo 1090, Nueva Industrial Vallejo",norte,bajo,mcdonalds,McDonald's,2026-03-22T15:22:35.386211,True,0.0,7.54,37-50 min,380.02,,Envío Gratis,big_mac,Big Mac,95.39,,True
+didi_food,6,"Calz. Vallejo 1090, Nueva Industrial Vallejo",norte,bajo,mcdonalds,McDonald's,2026-03-22T15:22:35.386211,True,0.0,7.54,37-50 min,380.02,,Envío Gratis,mctrio_big_mac,McTrio Big Mac,162.96,,True
+didi_food,6,"Calz. Vallejo 1090, Nueva Industrial Vallejo",norte,bajo,mcdonalds,McDonald's,2026-03-22T15:22:35.386211,True,0.0,7.54,37-50 min,380.02,,Envío Gratis,mcnuggets_10,McNuggets 10 pzas,114.13,,True
+didi_food,6,"Calz. Vallejo 1090, Nueva Industrial Vallejo",norte,bajo,burger_king,Burger King,2026-03-22T15:22:35.386211,True,27.38,6.87,30-50 min,261.51,,Cupón $40 OFF,whopper,Whopper,94.27,,True
+didi_food,6,"Calz. Vallejo 1090, Nueva Industrial Vallejo",norte,bajo,burger_king,Burger King,2026-03-22T15:22:35.386211,True,27.38,6.87,30-50 min,261.51,,Cupón $40 OFF,combo_whopper,Combo Whopper,132.99,,True
+didi_food,6,"Calz. Vallejo 1090, Nueva Industrial Vallejo",norte,bajo,starbucks,Starbucks,2026-03-22T15:22:35.386211,False,,,,,Tienda 'Starbucks' no disponible en esta zona,,,,,,
+didi_food,7,"Calz. Ignacio Zaragoza 1700, Ejército de Oriente",oriente,bajo,mcdonalds,McDonald's,2026-03-22T15:22:35.386211,False,,,,,Tienda 'McDonald's' no disponible en esta zona,,,,,,
+didi_food,7,"Calz. Ignacio Zaragoza 1700, Ejército de Oriente",oriente,bajo,burger_king,Burger King,2026-03-22T15:22:35.386211,True,27.59,7.49,45-53 min,170.88,,,whopper,Whopper,91.93,,False
+didi_food,7,"Calz. Ignacio Zaragoza 1700, Ejército de Oriente",oriente,bajo,burger_king,Burger King,2026-03-22T15:22:35.386211,True,27.59,7.49,45-53 min,170.88,,,combo_whopper,Combo Whopper,135.8,,True
+didi_food,7,"Calz. Ignacio Zaragoza 1700, Ejército de Oriente",oriente,bajo,starbucks,Starbucks,2026-03-22T15:22:35.386211,True,35.95,6.59,38-55 min,194.58,,,caffe_americano,Caffe Americano Grande,61.51,,True
+didi_food,7,"Calz. Ignacio Zaragoza 1700, Ejército de Oriente",oriente,bajo,starbucks,Starbucks,2026-03-22T15:22:35.386211,True,35.95,6.59,38-55 min,194.58,,,frappuccino_mocha,Frappuccino Mocha Grande,90.53,,True
+didi_food,8,"Eje 6 Sur, Leyes de Reforma",oriente,bajo,mcdonalds,McDonald's,2026-03-22T15:22:35.386211,False,,,,,Tienda 'McDonald's' no disponible en esta zona,,,,,,
+didi_food,8,"Eje 6 Sur, Leyes de Reforma",oriente,bajo,burger_king,Burger King,2026-03-22T15:22:35.386211,True,37.26,6.48,38-59 min,182.04,,,whopper,Whopper,88.24,,False
+didi_food,8,"Eje 6 Sur, Leyes de Reforma",oriente,bajo,burger_king,Burger King,2026-03-22T15:22:35.386211,True,37.26,6.48,38-59 min,182.04,,,combo_whopper,Combo Whopper,138.3,,True
+didi_food,8,"Eje 6 Sur, Leyes de Reforma",oriente,bajo,starbucks,Starbucks,2026-03-22T15:22:35.386211,True,32.67,6.45,44-50 min,197.19,,,caffe_americano,Caffe Americano Grande,61.71,,True
+didi_food,8,"Eje 6 Sur, Leyes de Reforma",oriente,bajo,starbucks,Starbucks,2026-03-22T15:22:35.386211,True,32.67,6.45,44-50 min,197.19,,,frappuccino_mocha,Frappuccino Mocha Grande,96.36,,True
+didi_food,9,"Av. Santa Fe 440, Santa Fe",poniente,alto,mcdonalds,McDonald's,2026-03-22T15:22:35.386211,False,,,,,Tienda 'McDonald's' no disponible en esta zona,,,,,,
+didi_food,9,"Av. Santa Fe 440, Santa Fe",poniente,alto,burger_king,Burger King,2026-03-22T15:22:35.386211,True,18.97,7.3,23-42 min,283.88,,,whopper,Whopper,97.77,,True
+didi_food,9,"Av. Santa Fe 440, Santa Fe",poniente,alto,burger_king,Burger King,2026-03-22T15:22:35.386211,True,18.97,7.3,23-42 min,283.88,,,combo_whopper,Combo Whopper,159.84,,True
+didi_food,9,"Av. Santa Fe 440, Santa Fe",poniente,alto,starbucks,Starbucks,2026-03-22T15:22:35.386211,True,0.0,7.15,23-47 min,179.07,,Envío Gratis,caffe_americano,Caffe Americano Grande,69.79,,True
+didi_food,9,"Av. Santa Fe 440, Santa Fe",poniente,alto,starbucks,Starbucks,2026-03-22T15:22:35.386211,True,0.0,7.15,23-47 min,179.07,,Envío Gratis,frappuccino_mocha,Frappuccino Mocha Grande,102.13,,True
+didi_food,10,"Av. Revolución 1500, Guadalupe Inn",poniente,medio,mcdonalds,McDonald's,2026-03-22T15:22:35.386211,True,21.37,6.51,23-38 min,419.48,,,big_mac,Big Mac,107.32,,True
+didi_food,10,"Av. Revolución 1500, Guadalupe Inn",poniente,medio,mcdonalds,McDonald's,2026-03-22T15:22:35.386211,True,21.37,6.51,23-38 min,419.48,,,mctrio_big_mac,McTrio Big Mac,170.25,,True
+didi_food,10,"Av. Revolución 1500, Guadalupe Inn",poniente,medio,mcdonalds,McDonald's,2026-03-22T15:22:35.386211,True,21.37,6.51,23-38 min,419.48,,,mcnuggets_10,McNuggets 10 pzas,114.03,135.17,True
+didi_food,10,"Av. Revolución 1500, Guadalupe Inn",poniente,medio,burger_king,Burger King,2026-03-22T15:22:35.386211,True,20.97,6.47,32-43 min,264.43,,,whopper,Whopper,91.17,,True
+didi_food,10,"Av. Revolución 1500, Guadalupe Inn",poniente,medio,burger_king,Burger King,2026-03-22T15:22:35.386211,True,20.97,6.47,32-43 min,264.43,,,combo_whopper,Combo Whopper,145.82,,True
+didi_food,10,"Av. Revolución 1500, Guadalupe Inn",poniente,medio,starbucks,Starbucks,2026-03-22T15:22:35.386211,True,20.02,6.45,27-38 min,197.43,,,caffe_americano,Caffe Americano Grande,71.19,,True
+didi_food,10,"Av. Revolución 1500, Guadalupe Inn",poniente,medio,starbucks,Starbucks,2026-03-22T15:22:35.386211,True,20.02,6.45,27-38 min,197.43,,,frappuccino_mocha,Frappuccino Mocha Grande,99.77,,True

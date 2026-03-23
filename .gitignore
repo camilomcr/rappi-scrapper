@@ -1,12 +1,45 @@
-.env
+# Python
+venv/
 .venv/
 __pycache__/
-*.pyc
-.DS_Store
+*.py[cod]
 *.egg-info/
+dist/
+build/
+
+# Environment
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Claude
 .claude/
 CLAUDE.md
-.idea/
-.vscode/
+
+# Data - raw and screenshots are local only
+data/raw/
+data/screenshots/
+!data/raw/.gitkeep
+!data/screenshots/.gitkeep
+
+# Processed data - only keep latest and sample (exclude timestamped intermediates)
+data/processed/competitive_data_2026-*.json
+data/processed/competitive_data_2026-*.csv
+data/processed/informe_competitivo_2026-*.html
+!data/processed/competitive_data_latest.json
+!data/processed/competitive_data_latest.csv
+!data/processed/sample_data.json
+!data/processed/sample_data.csv
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Logs
+logs/
 *.log
-*.pdf
+!logs/.gitkeep

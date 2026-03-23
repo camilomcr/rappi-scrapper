@@ -1,0 +1,3048 @@
+[
+  {
+    "platform": "rappi",
+    "address_id": 1,
+    "address": "Eje Central Lázaro Cárdenas 26, Centro Histórico",
+    "zone": "centro",
+    "nse": "medio",
+    "store_id": "mcdonalds",
+    "store_name": "McDonald's",
+    "timestamp": "2026-03-22T15:22:35.386211",
+    "store_available": true,
+    "products": [
+      {
+        "product_id": "big_mac",
+        "name": "Big Mac",
+        "price": 103.82,
+        "original_price": null,
+        "available": true
+      },
+      {
+        "product_id": "mctrio_big_mac",
+        "name": "McTrio Big Mac",
+        "price": 183.23,
+        "original_price": null,
+        "available": true
+      },
+      {
+        "product_id": "mcnuggets_10",
+        "name": "McNuggets 10 pzas",
+        "price": 114.08,
+        "original_price": null,
+        "available": true
+      }
+    ],
+    "delivery_fee": 0.0,
+    "service_fee": 9.01,
+    "estimated_delivery_time": "18-40 min",
+    "active_discounts": [
+      "Envío Gratis"
+    ],
+    "total_price": 410.14,
+    "error": null
+  },
+  {
+    "platform": "rappi",
+    "address_id": 1,
+    "address": "Eje Central Lázaro Cárdenas 26, Centro Histórico",
+    "zone": "centro",
+    "nse": "medio",
+    "store_id": "burger_king",
+    "store_name": "Burger King",
+    "timestamp": "2026-03-22T15:22:35.386211",
+    "store_available": true,
+    "products": [
+      {
+        "product_id": "whopper",
+        "name": "Whopper",
+        "price": 98.5,
+        "original_price": null,
+        "available": true
+      },
+      {
+        "product_id": "combo_whopper",
+        "name": "Combo Whopper",
+        "price": 152.86,
+        "original_price": 181.07,
+        "available": true
+      }
+    ],
+    "delivery_fee": 0.0,
+    "service_fee": 9.47,
+    "estimated_delivery_time": "21-31 min",
+    "active_discounts": [
+      "Envío Gratis"
+    ],
+    "total_price": 260.83,
+    "error": null
+  },
+  {
+    "platform": "rappi",
+    "address_id": 1,
+    "address": "Eje Central Lázaro Cárdenas 26, Centro Histórico",
+    "zone": "centro",
+    "nse": "medio",
+    "store_id": "starbucks",
+    "store_name": "Starbucks",
+    "timestamp": "2026-03-22T15:22:35.386211",
+    "store_available": true,
+    "products": [
+      {
+        "product_id": "caffe_americano",
+        "name": "Caffe Americano Grande",
+        "price": 70.3,
+        "original_price": 83.79,
+        "available": true
+      },
+      {
+        "product_id": "frappuccino_mocha",
+        "name": "Frappuccino Mocha Grande",
+        "price": 109.43,
+        "original_price": 126.79,
+        "available": true
+      }
+    ],
+    "delivery_fee": 0.0,
+    "service_fee": 8.75,
+    "estimated_delivery_time": "16-30 min",
+    "active_discounts": [
+      "Envío Gratis"
+    ],
+    "total_price": 188.48,
+    "error": null
+  },
+  {
+    "platform": "rappi",
+    "address_id": 2,
+    "address": "Av. Paseo de la Reforma 222, Juárez",
+    "zone": "centro",
+    "nse": "alto",
+    "store_id": "mcdonalds",
+    "store_name": "McDonald's",
+    "timestamp": "2026-03-22T15:22:35.386211",
+    "store_available": true,
+    "products": [
+      {
+        "product_id": "big_mac",
+        "name": "Big Mac",
+        "price": 120.0,
+        "original_price": null,
+        "available": true
+      },
+      {
+        "product_id": "mctrio_big_mac",
+        "name": "McTrio Big Mac",
+        "price": 185.7,
+        "original_price": null,
+        "available": true
+      },
+      {
+        "product_id": "mcnuggets_10",
+        "name": "McNuggets 10 pzas",
+        "price": 120.73,
+        "original_price": null,
+        "available": true
+      }
+    ],
+    "delivery_fee": 0.0,
+    "service_fee": 9.33,
+    "estimated_delivery_time": "25-32 min",
+    "active_discounts": [
+      "Envío Gratis"
+    ],
+    "total_price": 435.76,
+    "error": null
+  },
+  {
+    "platform": "rappi",
+    "address_id": 2,
+    "address": "Av. Paseo de la Reforma 222, Juárez",
+    "zone": "centro",
+    "nse": "alto",
+    "store_id": "burger_king",
+    "store_name": "Burger King",
+    "timestamp": "2026-03-22T15:22:35.386211",
+    "store_available": true,
+    "products": [
+      {
+        "product_id": "whopper",
+        "name": "Whopper",
+        "price": 103.56,
+        "original_price": null,
+        "available": false
+      },
+      {
+        "product_id": "combo_whopper",
+        "name": "Combo Whopper",
+        "price": 159.39,
+        "original_price": null,
+        "available": true
+      }
+    ],
+    "delivery_fee": 25.69,
+    "service_fee": 8.2,
+    "estimated_delivery_time": "20-36 min",
+    "active_discounts": [
+      "2x1 en combos"
+    ],
+    "total_price": 193.28,
+    "error": null
+  },
+  {
+    "platform": "rappi",
+    "address_id": 2,
+    "address": "Av. Paseo de la Reforma 222, Juárez",
+    "zone": "centro",
+    "nse": "alto",
+    "store_id": "starbucks",
+    "store_name": "Starbucks",
+    "timestamp": "2026-03-22T15:22:35.386211",
+    "store_available": true,
+    "products": [
+      {
+        "product_id": "caffe_americano",
+        "name": "Caffe Americano Grande",
+        "price": 76.11,
+        "original_price": null,
+        "available": true
+      },
+      {
+        "product_id": "frappuccino_mocha",
+        "name": "Frappuccino Mocha Grande",
+        "price": 110.24,
+        "original_price": null,
+        "available": true
+      }
+    ],
+    "delivery_fee": 19.89,
+    "service_fee": 8.35,
+    "estimated_delivery_time": "23-34 min",
+    "active_discounts": [],
+    "total_price": 214.59,
+    "error": null
+  },
+  {
+    "platform": "rappi",
+    "address_id": 3,
+    "address": "Av. Insurgentes Sur 1602, Crédito Constructor",
+    "zone": "sur",
+    "nse": "alto",
+    "store_id": "mcdonalds",
+    "store_name": "McDonald's",
+    "timestamp": "2026-03-22T15:22:35.386211",
+    "store_available": true,
+    "products": [
+      {
+        "product_id": "big_mac",
+        "name": "Big Mac",
+        "price": 115.41,
+        "original_price": null,
+        "available": false
+      },
+      {
+        "product_id": "mctrio_big_mac",
+        "name": "McTrio Big Mac",
+        "price": 181.15,
+        "original_price": null,
+        "available": true
+      },
+      {
+        "product_id": "mcnuggets_10",
+        "name": "McNuggets 10 pzas",
+        "price": 129.46,
+        "original_price": 146.55,
+        "available": true
+      }
+    ],
+    "delivery_fee": 30.12,
+    "service_fee": 8.79,
+    "estimated_delivery_time": "27-43 min",
+    "active_discounts": [
+      "$50 de descuento"
+    ],
+    "total_price": 349.52,
+    "error": null
+  },
+  {
+    "platform": "rappi",
+    "address_id": 3,
+    "address": "Av. Insurgentes Sur 1602, Crédito Constructor",
+    "zone": "sur",
+    "nse": "alto",
+    "store_id": "burger_king",
+    "store_name": "Burger King",
+    "timestamp": "2026-03-22T15:22:35.386211",
+    "store_available": true,
+    "products": [
+      {
+        "product_id": "whopper",
+        "name": "Whopper",
+        "price": 98.87,
+        "original_price": null,
+        "available": true
+      },
+      {
+        "product_id": "combo_whopper",
+        "name": "Combo Whopper",
+        "price": 157.03,
+        "original_price": null,
+        "available": true
+      }
+    ],
+    "delivery_fee": 24.49,
+    "service_fee": 8.88,
+    "estimated_delivery_time": "24-43 min",
+    "active_discounts": [],
+    "total_price": 289.27,
+    "error": null
+  },
+  {
+    "platform": "rappi",
+    "address_id": 3,
+    "address": "Av. Insurgentes Sur 1602, Crédito Constructor",
+    "zone": "sur",
+    "nse": "alto",
+    "store_id": "starbucks",
+    "store_name": "Starbucks",
+    "timestamp": "2026-03-22T15:22:35.386211",
+    "store_available": true,
+    "products": [
+      {
+        "product_id": "caffe_americano",
+        "name": "Caffe Americano Grande",
+        "price": 72.62,
+        "original_price": null,
+        "available": true
+      },
+      {
+        "product_id": "frappuccino_mocha",
+        "name": "Frappuccino Mocha Grande",
+        "price": 110.33,
+        "original_price": 129.61,
+        "available": true
+      }
+    ],
+    "delivery_fee": 34.26,
+    "service_fee": 9.76,
+    "estimated_delivery_time": "29-40 min",
+    "active_discounts": [],
+    "total_price": 226.97,
+    "error": null
+  },
+  {
+    "platform": "rappi",
+    "address_id": 4,
+    "address": "Calz. de Tlalpan 1640, Country Club",
+    "zone": "sur",
+    "nse": "alto",
+    "store_id": "mcdonalds",
+    "store_name": "McDonald's",
+    "timestamp": "2026-03-22T15:22:35.386211",
+    "store_available": true,
+    "products": [
+      {
+        "product_id": "big_mac",
+        "name": "Big Mac",
+        "price": 112.88,
+        "original_price": null,
+        "available": true
+      },
+      {
+        "product_id": "mctrio_big_mac",
+        "name": "McTrio Big Mac",
+        "price": 183.05,
+        "original_price": null,
+        "available": true
+      },
+      {
+        "product_id": "mcnuggets_10",
+        "name": "McNuggets 10 pzas",
+        "price": 119.69,
+        "original_price": null,
+        "available": true
+      }
+    ],
+    "delivery_fee": 0.0,
+    "service_fee": 9.06,
+    "estimated_delivery_time": "30-42 min",
+    "active_discounts": [
+      "Envío Gratis"
+    ],
+    "total_price": 424.68,
+    "error": null
+  },
+  {
+    "platform": "rappi",
+    "address_id": 4,
+    "address": "Calz. de Tlalpan 1640, Country Club",
+    "zone": "sur",
+    "nse": "alto",
+    "store_id": "burger_king",
+    "store_name": "Burger King",
+    "timestamp": "2026-03-22T15:22:35.386211",
+    "store_available": true,
+    "products": [
+      {
+        "product_id": "whopper",
+        "name": "Whopper",
+        "price": 104.24,
+        "original_price": null,
+        "available": false
+      },
+      {
+        "product_id": "combo_whopper",
+        "name": "Combo Whopper",
+        "price": 163.16,
+        "original_price": null,
+        "available": true
+      }
+    ],
+    "delivery_fee": 31.47,
+    "service_fee": 8.82,
+    "estimated_delivery_time": "25-42 min",
+    "active_discounts": [],
+    "total_price": 203.45,
+    "error": null
+  },
+  {
+    "platform": "rappi",
+    "address_id": 4,
+    "address": "Calz. de Tlalpan 1640, Country Club",
+    "zone": "sur",
+    "nse": "alto",
+    "store_id": "starbucks",
+    "store_name": "Starbucks",
+    "timestamp": "2026-03-22T15:22:35.386211",
+    "store_available": true,
+    "products": [
+      {
+        "product_id": "caffe_americano",
+        "name": "Caffe Americano Grande",
+        "price": 73.69,
+        "original_price": 81.37,
+        "available": true
+      },
+      {
+        "product_id": "frappuccino_mocha",
+        "name": "Frappuccino Mocha Grande",
+        "price": 111.23,
+        "original_price": 138.1,
+        "available": true
+      }
+    ],
+    "delivery_fee": 23.98,
+    "service_fee": 8.16,
+    "estimated_delivery_time": "28-38 min",
+    "active_discounts": [
+      "Envío gratis en tu primera compra"
+    ],
+    "total_price": 217.06,
+    "error": null
+  },
+  {
+    "platform": "rappi",
+    "address_id": 5,
+    "address": "Av. Insurgentes Norte 1500, Tepeyac",
+    "zone": "norte",
+    "nse": "medio",
+    "store_id": "mcdonalds",
+    "store_name": "McDonald's",
+    "timestamp": "2026-03-22T15:22:35.386211",
+    "store_available": true,
+    "products": [
+      {
+        "product_id": "big_mac",
+        "name": "Big Mac",
+        "price": 104.99,
+        "original_price": null,
+        "available": true
+      },
+      {
+        "product_id": "mctrio_big_mac",
+        "name": "McTrio Big Mac",
+        "price": 178.51,
+        "original_price": null,
+        "available": true
+      },
+      {
+        "product_id": "mcnuggets_10",
+        "name": "McNuggets 10 pzas",
+        "price": 115.32,
+        "original_price": 136.79,
+        "available": true
+      }
+    ],
+    "delivery_fee": 31.48,
+    "service_fee": 9.41,
+    "estimated_delivery_time": "35-41 min",
+    "active_discounts": [
+      "20% en tu primer pedido"
+    ],
+    "total_price": 439.71,
+    "error": null
+  },
+  {
+    "platform": "rappi",
+    "address_id": 5,
+    "address": "Av. Insurgentes Norte 1500, Tepeyac",
+    "zone": "norte",
+    "nse": "medio",
+    "store_id": "burger_king",
+    "store_name": "Burger King",
+    "timestamp": "2026-03-22T15:22:35.386211",
+    "store_available": true,
+    "products": [
+      {
+        "product_id": "whopper",
+        "name": "Whopper",
+        "price": 95.13,
+        "original_price": 114.85,
+        "available": true
+      },
+      {
+        "product_id": "combo_whopper",
+        "name": "Combo Whopper",
+        "price": 144.28,
+        "original_price": null,
+        "available": true
+      }
+    ],
+    "delivery_fee": 26.48,
+    "service_fee": 9.55,
+    "estimated_delivery_time": "26-40 min",
+    "active_discounts": [],
+    "total_price": 275.44,
+    "error": null
+  },
+  {
+    "platform": "rappi",
+    "address_id": 5,
+    "address": "Av. Insurgentes Norte 1500, Tepeyac",
+    "zone": "norte",
+    "nse": "medio",
+    "store_id": "starbucks",
+    "store_name": "Starbucks",
+    "timestamp": "2026-03-22T15:22:35.386211",
+    "store_available": true,
+    "products": [
+      {
+        "product_id": "caffe_americano",
+        "name": "Caffe Americano Grande",
+        "price": 68.51,
+        "original_price": 85.69,
+        "available": true
+      },
+      {
+        "product_id": "frappuccino_mocha",
+        "name": "Frappuccino Mocha Grande",
+        "price": 104.02,
+        "original_price": null,
+        "available": true
+      }
+    ],
+    "delivery_fee": 0.0,
+    "service_fee": 8.4,
+    "estimated_delivery_time": "31-44 min",
+    "active_discounts": [
+      "Envío Gratis"
+    ],
+    "total_price": 180.93,
+    "error": null
+  },
+  {
+    "platform": "rappi",
+    "address_id": 6,
+    "address": "Calz. Vallejo 1090, Nueva Industrial Vallejo",
+    "zone": "norte",
+    "nse": "bajo",
+    "store_id": "mcdonalds",
+    "store_name": "McDonald's",
+    "timestamp": "2026-03-22T15:22:35.386211",
+    "store_available": true,
+    "products": [
+      {
+        "product_id": "big_mac",
+        "name": "Big Mac",
+        "price": 101.33,
+        "original_price": null,
+        "available": true
+      },
+      {
+        "product_id": "mctrio_big_mac",
+        "name": "McTrio Big Mac",
+        "price": 174.87,
+        "original_price": null,
+        "available": true
+      },
+      {
+        "product_id": "mcnuggets_10",
+        "name": "McNuggets 10 pzas",
+        "price": 109.54,
+        "original_price": null,
+        "available": true
+      }
+    ],
+    "delivery_fee": 34.91,
+    "service_fee": 8.21,
+    "estimated_delivery_time": "25-49 min",
+    "active_discounts": [],
+    "total_price": 428.86,
+    "error": null
+  },
+  {
+    "platform": "rappi",
+    "address_id": 6,
+    "address": "Calz. Vallejo 1090, Nueva Industrial Vallejo",
+    "zone": "norte",
+    "nse": "bajo",
+    "store_id": "burger_king",
+    "store_name": "Burger King",
+    "timestamp": "2026-03-22T15:22:35.386211",
+    "store_available": false,
+    "products": [],
+    "delivery_fee": null,
+    "service_fee": null,
+    "estimated_delivery_time": null,
+    "active_discounts": [],
+    "total_price": null,
+    "error": "Tienda 'Burger King' no disponible en esta zona"
+  },
+  {
+    "platform": "rappi",
+    "address_id": 6,
+    "address": "Calz. Vallejo 1090, Nueva Industrial Vallejo",
+    "zone": "norte",
+    "nse": "bajo",
+    "store_id": "starbucks",
+    "store_name": "Starbucks",
+    "timestamp": "2026-03-22T15:22:35.386211",
+    "store_available": true,
+    "products": [
+      {
+        "product_id": "caffe_americano",
+        "name": "Caffe Americano Grande",
+        "price": 65.37,
+        "original_price": null,
+        "available": true
+      },
+      {
+        "product_id": "frappuccino_mocha",
+        "name": "Frappuccino Mocha Grande",
+        "price": 95.45,
+        "original_price": 121.45,
+        "available": true
+      }
+    ],
+    "delivery_fee": 37.53,
+    "service_fee": 9.13,
+    "estimated_delivery_time": "25-49 min",
+    "active_discounts": [
+      "$50 de descuento"
+    ],
+    "total_price": 207.48,
+    "error": null
+  },
+  {
+    "platform": "rappi",
+    "address_id": 7,
+    "address": "Calz. Ignacio Zaragoza 1700, Ejército de Oriente",
+    "zone": "oriente",
+    "nse": "bajo",
+    "store_id": "mcdonalds",
+    "store_name": "McDonald's",
+    "timestamp": "2026-03-22T15:22:35.386211",
+    "store_available": true,
+    "products": [
+      {
+        "product_id": "big_mac",
+        "name": "Big Mac",
+        "price": 101.65,
+        "original_price": null,
+        "available": true
+      },
+      {
+        "product_id": "mctrio_big_mac",
+        "name": "McTrio Big Mac",
+        "price": 166.89,
+        "original_price": null,
+        "available": true
+      },
+      {
+        "product_id": "mcnuggets_10",
+        "name": "McNuggets 10 pzas",
+        "price": 114.69,
+        "original_price": null,
+        "available": false
+      }
+    ],
+    "delivery_fee": 44.27,
+    "service_fee": 8.12,
+    "estimated_delivery_time": "39-46 min",
+    "active_discounts": [
+      "2x1 en combos"
+    ],
+    "total_price": 320.93,
+    "error": null
+  },
+  {
+    "platform": "rappi",
+    "address_id": 7,
+    "address": "Calz. Ignacio Zaragoza 1700, Ejército de Oriente",
+    "zone": "oriente",
+    "nse": "bajo",
+    "store_id": "burger_king",
+    "store_name": "Burger King",
+    "timestamp": "2026-03-22T15:22:35.386211",
+    "store_available": true,
+    "products": [
+      {
+        "product_id": "whopper",
+        "name": "Whopper",
+        "price": 90.59,
+        "original_price": null,
+        "available": true
+      },
+      {
+        "product_id": "combo_whopper",
+        "name": "Combo Whopper",
+        "price": 137.93,
+        "original_price": null,
+        "available": true
+      }
+    ],
+    "delivery_fee": 38.35,
+    "service_fee": 8.64,
+    "estimated_delivery_time": "40-53 min",
+    "active_discounts": [
+      "$50 de descuento"
+    ],
+    "total_price": 275.51,
+    "error": null
+  },
+  {
+    "platform": "rappi",
+    "address_id": 7,
+    "address": "Calz. Ignacio Zaragoza 1700, Ejército de Oriente",
+    "zone": "oriente",
+    "nse": "bajo",
+    "store_id": "starbucks",
+    "store_name": "Starbucks",
+    "timestamp": "2026-03-22T15:22:35.386211",
+    "store_available": true,
+    "products": [
+      {
+        "product_id": "caffe_americano",
+        "name": "Caffe Americano Grande",
+        "price": 69.52,
+        "original_price": null,
+        "available": true
+      },
+      {
+        "product_id": "frappuccino_mocha",
+        "name": "Frappuccino Mocha Grande",
+        "price": 95.91,
+        "original_price": 116.11,
+        "available": true
+      }
+    ],
+    "delivery_fee": 39.28,
+    "service_fee": 9.39,
+    "estimated_delivery_time": "40-49 min",
+    "active_discounts": [],
+    "total_price": 214.1,
+    "error": null
+  },
+  {
+    "platform": "rappi",
+    "address_id": 8,
+    "address": "Eje 6 Sur, Leyes de Reforma",
+    "zone": "oriente",
+    "nse": "bajo",
+    "store_id": "mcdonalds",
+    "store_name": "McDonald's",
+    "timestamp": "2026-03-22T15:22:35.386211",
+    "store_available": true,
+    "products": [
+      {
+        "product_id": "big_mac",
+        "name": "Big Mac",
+        "price": 107.78,
+        "original_price": 132.23,
+        "available": true
+      },
+      {
+        "product_id": "mctrio_big_mac",
+        "name": "McTrio Big Mac",
+        "price": 162.3,
+        "original_price": null,
+        "available": true
+      },
+      {
+        "product_id": "mcnuggets_10",
+        "name": "McNuggets 10 pzas",
+        "price": 118.47,
+        "original_price": 140.79,
+        "available": true
+      }
+    ],
+    "delivery_fee": 38.62,
+    "service_fee": 8.3,
+    "estimated_delivery_time": "32-53 min",
+    "active_discounts": [
+      "20% en tu primer pedido"
+    ],
+    "total_price": 435.47,
+    "error": null
+  },
+  {
+    "platform": "rappi",
+    "address_id": 8,
+    "address": "Eje 6 Sur, Leyes de Reforma",
+    "zone": "oriente",
+    "nse": "bajo",
+    "store_id": "burger_king",
+    "store_name": "Burger King",
+    "timestamp": "2026-03-22T15:22:35.386211",
+    "store_available": true,
+    "products": [
+      {
+        "product_id": "whopper",
+        "name": "Whopper",
+        "price": 90.74,
+        "original_price": 105.41,
+        "available": true
+      },
+      {
+        "product_id": "combo_whopper",
+        "name": "Combo Whopper",
+        "price": 145.74,
+        "original_price": null,
+        "available": true
+      }
+    ],
+    "delivery_fee": 0.0,
+    "service_fee": 8.55,
+    "estimated_delivery_time": "38-51 min",
+    "active_discounts": [
+      "Envío Gratis"
+    ],
+    "total_price": 245.03,
+    "error": null
+  },
+  {
+    "platform": "rappi",
+    "address_id": 8,
+    "address": "Eje 6 Sur, Leyes de Reforma",
+    "zone": "oriente",
+    "nse": "bajo",
+    "store_id": "starbucks",
+    "store_name": "Starbucks",
+    "timestamp": "2026-03-22T15:22:35.386211",
+    "store_available": true,
+    "products": [
+      {
+        "product_id": "caffe_americano",
+        "name": "Caffe Americano Grande",
+        "price": 71.31,
+        "original_price": null,
+        "available": true
+      },
+      {
+        "product_id": "frappuccino_mocha",
+        "name": "Frappuccino Mocha Grande",
+        "price": 102.74,
+        "original_price": 121.49,
+        "available": true
+      }
+    ],
+    "delivery_fee": 44.1,
+    "service_fee": 9.51,
+    "estimated_delivery_time": "40-48 min",
+    "active_discounts": [
+      "Envío Gratis"
+    ],
+    "total_price": 227.66,
+    "error": null
+  },
+  {
+    "platform": "rappi",
+    "address_id": 9,
+    "address": "Av. Santa Fe 440, Santa Fe",
+    "zone": "poniente",
+    "nse": "alto",
+    "store_id": "mcdonalds",
+    "store_name": "McDonald's",
+    "timestamp": "2026-03-22T15:22:35.386211",
+    "store_available": true,
+    "products": [
+      {
+        "product_id": "big_mac",
+        "name": "Big Mac",
+        "price": 109.17,
+        "original_price": null,
+        "available": true
+      },
+      {
+        "product_id": "mctrio_big_mac",
+        "name": "McTrio Big Mac",
+        "price": 195.81,
+        "original_price": null,
+        "available": true
+      },
+      {
+        "product_id": "mcnuggets_10",
+        "name": "McNuggets 10 pzas",
+        "price": 129.59,
+        "original_price": null,
+        "available": true
+      }
+    ],
+    "delivery_fee": 0.0,
+    "service_fee": 8.6,
+    "estimated_delivery_time": "21-37 min",
+    "active_discounts": [
+      "Envío Gratis"
+    ],
+    "total_price": 443.17,
+    "error": null
+  },
+  {
+    "platform": "rappi",
+    "address_id": 9,
+    "address": "Av. Santa Fe 440, Santa Fe",
+    "zone": "poniente",
+    "nse": "alto",
+    "store_id": "burger_king",
+    "store_name": "Burger King",
+    "timestamp": "2026-03-22T15:22:35.386211",
+    "store_available": true,
+    "products": [
+      {
+        "product_id": "whopper",
+        "name": "Whopper",
+        "price": 108.95,
+        "original_price": null,
+        "available": false
+      },
+      {
+        "product_id": "combo_whopper",
+        "name": "Combo Whopper",
+        "price": 150.43,
+        "original_price": null,
+        "available": true
+      }
+    ],
+    "delivery_fee": 0.0,
+    "service_fee": 8.58,
+    "estimated_delivery_time": "23-37 min",
+    "active_discounts": [
+      "Envío Gratis"
+    ],
+    "total_price": 159.01,
+    "error": null
+  },
+  {
+    "platform": "rappi",
+    "address_id": 9,
+    "address": "Av. Santa Fe 440, Santa Fe",
+    "zone": "poniente",
+    "nse": "alto",
+    "store_id": "starbucks",
+    "store_name": "Starbucks",
+    "timestamp": "2026-03-22T15:22:35.386211",
+    "store_available": true,
+    "products": [
+      {
+        "product_id": "caffe_americano",
+        "name": "Caffe Americano Grande",
+        "price": 76.4,
+        "original_price": null,
+        "available": true
+      },
+      {
+        "product_id": "frappuccino_mocha",
+        "name": "Frappuccino Mocha Grande",
+        "price": 111.09,
+        "original_price": null,
+        "available": true
+      }
+    ],
+    "delivery_fee": 20.9,
+    "service_fee": 9.77,
+    "estimated_delivery_time": "27-35 min",
+    "active_discounts": [],
+    "total_price": 218.16,
+    "error": null
+  },
+  {
+    "platform": "rappi",
+    "address_id": 10,
+    "address": "Av. Revolución 1500, Guadalupe Inn",
+    "zone": "poniente",
+    "nse": "medio",
+    "store_id": "mcdonalds",
+    "store_name": "McDonald's",
+    "timestamp": "2026-03-22T15:22:35.386211",
+    "store_available": true,
+    "products": [
+      {
+        "product_id": "big_mac",
+        "name": "Big Mac",
+        "price": 110.79,
+        "original_price": null,
+        "available": true
+      },
+      {
+        "product_id": "mctrio_big_mac",
+        "name": "McTrio Big Mac",
+        "price": 185.23,
+        "original_price": null,
+        "available": true
+      },
+      {
+        "product_id": "mcnuggets_10",
+        "name": "McNuggets 10 pzas",
+        "price": 116.73,
+        "original_price": null,
+        "available": true
+      }
+    ],
+    "delivery_fee": 23.97,
+    "service_fee": 8.33,
+    "estimated_delivery_time": "23-42 min",
+    "active_discounts": [],
+    "total_price": 445.05,
+    "error": null
+  },
+  {
+    "platform": "rappi",
+    "address_id": 10,
+    "address": "Av. Revolución 1500, Guadalupe Inn",
+    "zone": "poniente",
+    "nse": "medio",
+    "store_id": "burger_king",
+    "store_name": "Burger King",
+    "timestamp": "2026-03-22T15:22:35.386211",
+    "store_available": true,
+    "products": [
+      {
+        "product_id": "whopper",
+        "name": "Whopper",
+        "price": 99.68,
+        "original_price": null,
+        "available": true
+      },
+      {
+        "product_id": "combo_whopper",
+        "name": "Combo Whopper",
+        "price": 146.08,
+        "original_price": null,
+        "available": true
+      }
+    ],
+    "delivery_fee": 27.21,
+    "service_fee": 8.68,
+    "estimated_delivery_time": "27-35 min",
+    "active_discounts": [],
+    "total_price": 281.65,
+    "error": null
+  },
+  {
+    "platform": "rappi",
+    "address_id": 10,
+    "address": "Av. Revolución 1500, Guadalupe Inn",
+    "zone": "poniente",
+    "nse": "medio",
+    "store_id": "starbucks",
+    "store_name": "Starbucks",
+    "timestamp": "2026-03-22T15:22:35.386211",
+    "store_available": true,
+    "products": [
+      {
+        "product_id": "caffe_americano",
+        "name": "Caffe Americano Grande",
+        "price": 75.31,
+        "original_price": null,
+        "available": true
+      },
+      {
+        "product_id": "frappuccino_mocha",
+        "name": "Frappuccino Mocha Grande",
+        "price": 102.73,
+        "original_price": null,
+        "available": true
+      }
+    ],
+    "delivery_fee": 21.85,
+    "service_fee": 9.81,
+    "estimated_delivery_time": "21-35 min",
+    "active_discounts": [],
+    "total_price": 209.7,
+    "error": null
+  },
+  {
+    "platform": "uber_eats",
+    "address_id": 1,
+    "address": "Eje Central Lázaro Cárdenas 26, Centro Histórico",
+    "zone": "centro",
+    "nse": "medio",
+    "store_id": "mcdonalds",
+    "store_name": "McDonald's",
+    "timestamp": "2026-03-22T15:22:35.386211",
+    "store_available": true,
+    "products": [
+      {
+        "product_id": "big_mac",
+        "name": "Big Mac",
+        "price": 109.78,
+        "original_price": null,
+        "available": true
+      },
+      {
+        "product_id": "mctrio_big_mac",
+        "name": "McTrio Big Mac",
+        "price": 194.07,
+        "original_price": null,
+        "available": true
+      },
+      {
+        "product_id": "mcnuggets_10",
+        "name": "McNuggets 10 pzas",
+        "price": 125.95,
+        "original_price": null,
+        "available": true
+      }
+    ],
+    "delivery_fee": 26.88,
+    "service_fee": 11.15,
+    "estimated_delivery_time": "11-31 min",
+    "active_discounts": [
+      "Spend $200, Save $40"
+    ],
+    "total_price": 467.83,
+    "error": null
+  },
+  {
+    "platform": "uber_eats",
+    "address_id": 1,
+    "address": "Eje Central Lázaro Cárdenas 26, Centro Histórico",
+    "zone": "centro",
+    "nse": "medio",
+    "store_id": "burger_king",
+    "store_name": "Burger King",
+    "timestamp": "2026-03-22T15:22:35.386211",
+    "store_available": true,
+    "products": [
+      {
+        "product_id": "whopper",
+        "name": "Whopper",
+        "price": 105.6,
+        "original_price": null,
+        "available": true
+      },
+      {
+        "product_id": "combo_whopper",
+        "name": "Combo Whopper",
+        "price": 149.32,
+        "original_price": null,
+        "available": true
+      }
+    ],
+    "delivery_fee": 28.66,
+    "service_fee": 11.56,
+    "estimated_delivery_time": "17-34 min",
+    "active_discounts": [],
+    "total_price": 295.14,
+    "error": null
+  },
+  {
+    "platform": "uber_eats",
+    "address_id": 1,
+    "address": "Eje Central Lázaro Cárdenas 26, Centro Histórico",
+    "zone": "centro",
+    "nse": "medio",
+    "store_id": "starbucks",
+    "store_name": "Starbucks",
+    "timestamp": "2026-03-22T15:22:35.386211",
+    "store_available": true,
+    "products": [
+      {
+        "product_id": "caffe_americano",
+        "name": "Caffe Americano Grande",
+        "price": 77.43,
+        "original_price": null,
+        "available": true
+      },
+      {
+        "product_id": "frappuccino_mocha",
+        "name": "Frappuccino Mocha Grande",
+        "price": 108.18,
+        "original_price": null,
+        "available": true
+      }
+    ],
+    "delivery_fee": 30.82,
+    "service_fee": 12.82,
+    "estimated_delivery_time": "18-32 min",
+    "active_discounts": [],
+    "total_price": 229.25,
+    "error": null
+  },
+  {
+    "platform": "uber_eats",
+    "address_id": 2,
+    "address": "Av. Paseo de la Reforma 222, Juárez",
+    "zone": "centro",
+    "nse": "alto",
+    "store_id": "mcdonalds",
+    "store_name": "McDonald's",
+    "timestamp": "2026-03-22T15:22:35.386211",
+    "store_available": true,
+    "products": [
+      {
+        "product_id": "big_mac",
+        "name": "Big Mac",
+        "price": 115.65,
+        "original_price": null,
+        "available": true
+      },
+      {
+        "product_id": "mctrio_big_mac",
+        "name": "McTrio Big Mac",
+        "price": 194.87,
+        "original_price": null,
+        "available": true
+      },
+      {
+        "product_id": "mcnuggets_10",
+        "name": "McNuggets 10 pzas",
+        "price": 127.72,
+        "original_price": null,
+        "available": true
+      }
+    ],
+    "delivery_fee": 23.12,
+    "service_fee": 11.78,
+    "estimated_delivery_time": "16-25 min",
+    "active_discounts": [
+      "Buy 1 Get 1"
+    ],
+    "total_price": 473.14,
+    "error": null
+  },
+  {
+    "platform": "uber_eats",
+    "address_id": 2,
+    "address": "Av. Paseo de la Reforma 222, Juárez",
+    "zone": "centro",
+    "nse": "alto",
+    "store_id": "burger_king",
+    "store_name": "Burger King",
+    "timestamp": "2026-03-22T15:22:35.386211",
+    "store_available": true,
+    "products": [
+      {
+        "product_id": "whopper",
+        "name": "Whopper",
+        "price": 113.22,
+        "original_price": null,
+        "available": true
+      },
+      {
+        "product_id": "combo_whopper",
+        "name": "Combo Whopper",
+        "price": 168.95,
+        "original_price": null,
+        "available": true
+      }
+    ],
+    "delivery_fee": 32.96,
+    "service_fee": 11.52,
+    "estimated_delivery_time": "16-33 min",
+    "active_discounts": [],
+    "total_price": 326.65,
+    "error": null
+  },
+  {
+    "platform": "uber_eats",
+    "address_id": 2,
+    "address": "Av. Paseo de la Reforma 222, Juárez",
+    "zone": "centro",
+    "nse": "alto",
+    "store_id": "starbucks",
+    "store_name": "Starbucks",
+    "timestamp": "2026-03-22T15:22:35.386211",
+    "store_available": true,
+    "products": [
+      {
+        "product_id": "caffe_americano",
+        "name": "Caffe Americano Grande",
+        "price": 82.75,
+        "original_price": null,
+        "available": true
+      },
+      {
+        "product_id": "frappuccino_mocha",
+        "name": "Frappuccino Mocha Grande",
+        "price": 116.85,
+        "original_price": 136.39,
+        "available": true
+      }
+    ],
+    "delivery_fee": 26.93,
+    "service_fee": 11.2,
+    "estimated_delivery_time": "12-34 min",
+    "active_discounts": [],
+    "total_price": 237.73,
+    "error": null
+  },
+  {
+    "platform": "uber_eats",
+    "address_id": 3,
+    "address": "Av. Insurgentes Sur 1602, Crédito Constructor",
+    "zone": "sur",
+    "nse": "alto",
+    "store_id": "mcdonalds",
+    "store_name": "McDonald's",
+    "timestamp": "2026-03-22T15:22:35.386211",
+    "store_available": false,
+    "products": [],
+    "delivery_fee": null,
+    "service_fee": null,
+    "estimated_delivery_time": null,
+    "active_discounts": [],
+    "total_price": null,
+    "error": "Tienda 'McDonald's' no disponible en esta zona"
+  },
+  {
+    "platform": "uber_eats",
+    "address_id": 3,
+    "address": "Av. Insurgentes Sur 1602, Crédito Constructor",
+    "zone": "sur",
+    "nse": "alto",
+    "store_id": "burger_king",
+    "store_name": "Burger King",
+    "timestamp": "2026-03-22T15:22:35.386211",
+    "store_available": true,
+    "products": [
+      {
+        "product_id": "whopper",
+        "name": "Whopper",
+        "price": 112.05,
+        "original_price": 132.86,
+        "available": true
+      },
+      {
+        "product_id": "combo_whopper",
+        "name": "Combo Whopper",
+        "price": 157.57,
+        "original_price": null,
+        "available": true
+      }
+    ],
+    "delivery_fee": 34.37,
+    "service_fee": 11.61,
+    "estimated_delivery_time": "19-36 min",
+    "active_discounts": [
+      "Envío Gratis"
+    ],
+    "total_price": 315.6,
+    "error": null
+  },
+  {
+    "platform": "uber_eats",
+    "address_id": 3,
+    "address": "Av. Insurgentes Sur 1602, Crédito Constructor",
+    "zone": "sur",
+    "nse": "alto",
+    "store_id": "starbucks",
+    "store_name": "Starbucks",
+    "timestamp": "2026-03-22T15:22:35.386211",
+    "store_available": true,
+    "products": [
+      {
+        "product_id": "caffe_americano",
+        "name": "Caffe Americano Grande",
+        "price": 83.94,
+        "original_price": 108.31,
+        "available": true
+      },
+      {
+        "product_id": "frappuccino_mocha",
+        "name": "Frappuccino Mocha Grande",
+        "price": 112.53,
+        "original_price": null,
+        "available": true
+      }
+    ],
+    "delivery_fee": 28.43,
+    "service_fee": 11.39,
+    "estimated_delivery_time": "24-32 min",
+    "active_discounts": [
+      "Buy 1 Get 1"
+    ],
+    "total_price": 236.29,
+    "error": null
+  },
+  {
+    "platform": "uber_eats",
+    "address_id": 4,
+    "address": "Calz. de Tlalpan 1640, Country Club",
+    "zone": "sur",
+    "nse": "alto",
+    "store_id": "mcdonalds",
+    "store_name": "McDonald's",
+    "timestamp": "2026-03-22T15:22:35.386211",
+    "store_available": true,
+    "products": [
+      {
+        "product_id": "big_mac",
+        "name": "Big Mac",
+        "price": 121.52,
+        "original_price": null,
+        "available": true
+      },
+      {
+        "product_id": "mctrio_big_mac",
+        "name": "McTrio Big Mac",
+        "price": 203.75,
+        "original_price": 248.87,
+        "available": true
+      },
+      {
+        "product_id": "mcnuggets_10",
+        "name": "McNuggets 10 pzas",
+        "price": 126.19,
+        "original_price": null,
+        "available": false
+      }
+    ],
+    "delivery_fee": 29.51,
+    "service_fee": 10.86,
+    "estimated_delivery_time": "25-36 min",
+    "active_discounts": [],
+    "total_price": 365.64,
+    "error": null
+  },
+  {
+    "platform": "uber_eats",
+    "address_id": 4,
+    "address": "Calz. de Tlalpan 1640, Country Club",
+    "zone": "sur",
+    "nse": "alto",
+    "store_id": "burger_king",
+    "store_name": "Burger King",
+    "timestamp": "2026-03-22T15:22:35.386211",
+    "store_available": true,
+    "products": [
+      {
+        "product_id": "whopper",
+        "name": "Whopper",
+        "price": 105.58,
+        "original_price": null,
+        "available": true
+      },
+      {
+        "product_id": "combo_whopper",
+        "name": "Combo Whopper",
+        "price": 156.27,
+        "original_price": null,
+        "available": true
+      }
+    ],
+    "delivery_fee": 36.41,
+    "service_fee": 11.09,
+    "estimated_delivery_time": "15-35 min",
+    "active_discounts": [],
+    "total_price": 309.35,
+    "error": null
+  },
+  {
+    "platform": "uber_eats",
+    "address_id": 4,
+    "address": "Calz. de Tlalpan 1640, Country Club",
+    "zone": "sur",
+    "nse": "alto",
+    "store_id": "starbucks",
+    "store_name": "Starbucks",
+    "timestamp": "2026-03-22T15:22:35.386211",
+    "store_available": true,
+    "products": [
+      {
+        "product_id": "caffe_americano",
+        "name": "Caffe Americano Grande",
+        "price": 78.37,
+        "original_price": null,
+        "available": true
+      },
+      {
+        "product_id": "frappuccino_mocha",
+        "name": "Frappuccino Mocha Grande",
+        "price": 116.66,
+        "original_price": null,
+        "available": true
+      }
+    ],
+    "delivery_fee": 33.07,
+    "service_fee": 12.94,
+    "estimated_delivery_time": "17-36 min",
+    "active_discounts": [
+      "Spend $200, Save $40"
+    ],
+    "total_price": 241.04,
+    "error": null
+  },
+  {
+    "platform": "uber_eats",
+    "address_id": 5,
+    "address": "Av. Insurgentes Norte 1500, Tepeyac",
+    "zone": "norte",
+    "nse": "medio",
+    "store_id": "mcdonalds",
+    "store_name": "McDonald's",
+    "timestamp": "2026-03-22T15:22:35.386211",
+    "store_available": false,
+    "products": [],
+    "delivery_fee": null,
+    "service_fee": null,
+    "estimated_delivery_time": null,
+    "active_discounts": [],
+    "total_price": null,
+    "error": "Tienda 'McDonald's' no disponible en esta zona"
+  },
+  {
+    "platform": "uber_eats",
+    "address_id": 5,
+    "address": "Av. Insurgentes Norte 1500, Tepeyac",
+    "zone": "norte",
+    "nse": "medio",
+    "store_id": "burger_king",
+    "store_name": "Burger King",
+    "timestamp": "2026-03-22T15:22:35.386211",
+    "store_available": true,
+    "products": [
+      {
+        "product_id": "whopper",
+        "name": "Whopper",
+        "price": 108.24,
+        "original_price": null,
+        "available": true
+      },
+      {
+        "product_id": "combo_whopper",
+        "name": "Combo Whopper",
+        "price": 154.0,
+        "original_price": null,
+        "available": true
+      }
+    ],
+    "delivery_fee": 0.0,
+    "service_fee": 12.79,
+    "estimated_delivery_time": "27-38 min",
+    "active_discounts": [
+      "Envío Gratis"
+    ],
+    "total_price": 275.03,
+    "error": null
+  },
+  {
+    "platform": "uber_eats",
+    "address_id": 5,
+    "address": "Av. Insurgentes Norte 1500, Tepeyac",
+    "zone": "norte",
+    "nse": "medio",
+    "store_id": "starbucks",
+    "store_name": "Starbucks",
+    "timestamp": "2026-03-22T15:22:35.386211",
+    "store_available": true,
+    "products": [
+      {
+        "product_id": "caffe_americano",
+        "name": "Caffe Americano Grande",
+        "price": 79.31,
+        "original_price": null,
+        "available": true
+      },
+      {
+        "product_id": "frappuccino_mocha",
+        "name": "Frappuccino Mocha Grande",
+        "price": 110.04,
+        "original_price": null,
+        "available": true
+      }
+    ],
+    "delivery_fee": 34.78,
+    "service_fee": 11.47,
+    "estimated_delivery_time": "24-43 min",
+    "active_discounts": [
+      "$0 delivery fee"
+    ],
+    "total_price": 235.6,
+    "error": null
+  },
+  {
+    "platform": "uber_eats",
+    "address_id": 6,
+    "address": "Calz. Vallejo 1090, Nueva Industrial Vallejo",
+    "zone": "norte",
+    "nse": "bajo",
+    "store_id": "mcdonalds",
+    "store_name": "McDonald's",
+    "timestamp": "2026-03-22T15:22:35.386211",
+    "store_available": true,
+    "products": [
+      {
+        "product_id": "big_mac",
+        "name": "Big Mac",
+        "price": 111.65,
+        "original_price": null,
+        "available": true
+      },
+      {
+        "product_id": "mctrio_big_mac",
+        "name": "McTrio Big Mac",
+        "price": 182.97,
+        "original_price": null,
+        "available": true
+      },
+      {
+        "product_id": "mcnuggets_10",
+        "name": "McNuggets 10 pzas",
+        "price": 122.23,
+        "original_price": 139.87,
+        "available": true
+      }
+    ],
+    "delivery_fee": 35.52,
+    "service_fee": 12.2,
+    "estimated_delivery_time": "28-40 min",
+    "active_discounts": [],
+    "total_price": 464.57,
+    "error": null
+  },
+  {
+    "platform": "uber_eats",
+    "address_id": 6,
+    "address": "Calz. Vallejo 1090, Nueva Industrial Vallejo",
+    "zone": "norte",
+    "nse": "bajo",
+    "store_id": "burger_king",
+    "store_name": "Burger King",
+    "timestamp": "2026-03-22T15:22:35.386211",
+    "store_available": true,
+    "products": [
+      {
+        "product_id": "whopper",
+        "name": "Whopper",
+        "price": 98.06,
+        "original_price": null,
+        "available": true
+      },
+      {
+        "product_id": "combo_whopper",
+        "name": "Combo Whopper",
+        "price": 143.59,
+        "original_price": 163.48,
+        "available": true
+      }
+    ],
+    "delivery_fee": 0.0,
+    "service_fee": 12.63,
+    "estimated_delivery_time": "23-42 min",
+    "active_discounts": [
+      "Envío Gratis",
+      "Buy 1 Get 1"
+    ],
+    "total_price": 254.28,
+    "error": null
+  },
+  {
+    "platform": "uber_eats",
+    "address_id": 6,
+    "address": "Calz. Vallejo 1090, Nueva Industrial Vallejo",
+    "zone": "norte",
+    "nse": "bajo",
+    "store_id": "starbucks",
+    "store_name": "Starbucks",
+    "timestamp": "2026-03-22T15:22:35.386211",
+    "store_available": false,
+    "products": [],
+    "delivery_fee": null,
+    "service_fee": null,
+    "estimated_delivery_time": null,
+    "active_discounts": [],
+    "total_price": null,
+    "error": "Tienda 'Starbucks' no disponible en esta zona"
+  },
+  {
+    "platform": "uber_eats",
+    "address_id": 7,
+    "address": "Calz. Ignacio Zaragoza 1700, Ejército de Oriente",
+    "zone": "oriente",
+    "nse": "bajo",
+    "store_id": "mcdonalds",
+    "store_name": "McDonald's",
+    "timestamp": "2026-03-22T15:22:35.386211",
+    "store_available": false,
+    "products": [],
+    "delivery_fee": null,
+    "service_fee": null,
+    "estimated_delivery_time": null,
+    "active_discounts": [],
+    "total_price": null,
+    "error": "Tienda 'McDonald's' no disponible en esta zona"
+  },
+  {
+    "platform": "uber_eats",
+    "address_id": 7,
+    "address": "Calz. Ignacio Zaragoza 1700, Ejército de Oriente",
+    "zone": "oriente",
+    "nse": "bajo",
+    "store_id": "burger_king",
+    "store_name": "Burger King",
+    "timestamp": "2026-03-22T15:22:35.386211",
+    "store_available": true,
+    "products": [
+      {
+        "product_id": "whopper",
+        "name": "Whopper",
+        "price": 98.36,
+        "original_price": null,
+        "available": true
+      },
+      {
+        "product_id": "combo_whopper",
+        "name": "Combo Whopper",
+        "price": 141.75,
+        "original_price": 157.47,
+        "available": true
+      }
+    ],
+    "delivery_fee": 53.58,
+    "service_fee": 12.33,
+    "estimated_delivery_time": "26-40 min",
+    "active_discounts": [],
+    "total_price": 306.02,
+    "error": null
+  },
+  {
+    "platform": "uber_eats",
+    "address_id": 7,
+    "address": "Calz. Ignacio Zaragoza 1700, Ejército de Oriente",
+    "zone": "oriente",
+    "nse": "bajo",
+    "store_id": "starbucks",
+    "store_name": "Starbucks",
+    "timestamp": "2026-03-22T15:22:35.386211",
+    "store_available": true,
+    "products": [
+      {
+        "product_id": "caffe_americano",
+        "name": "Caffe Americano Grande",
+        "price": 73.66,
+        "original_price": 81.78,
+        "available": false
+      },
+      {
+        "product_id": "frappuccino_mocha",
+        "name": "Frappuccino Mocha Grande",
+        "price": 106.16,
+        "original_price": null,
+        "available": true
+      }
+    ],
+    "delivery_fee": 0.0,
+    "service_fee": 12.31,
+    "estimated_delivery_time": "27-49 min",
+    "active_discounts": [
+      "Envío Gratis"
+    ],
+    "total_price": 118.47,
+    "error": null
+  },
+  {
+    "platform": "uber_eats",
+    "address_id": 8,
+    "address": "Eje 6 Sur, Leyes de Reforma",
+    "zone": "oriente",
+    "nse": "bajo",
+    "store_id": "mcdonalds",
+    "store_name": "McDonald's",
+    "timestamp": "2026-03-22T15:22:35.386211",
+    "store_available": true,
+    "products": [
+      {
+        "product_id": "big_mac",
+        "name": "Big Mac",
+        "price": 106.5,
+        "original_price": null,
+        "available": true
+      },
+      {
+        "product_id": "mctrio_big_mac",
+        "name": "McTrio Big Mac",
+        "price": 181.28,
+        "original_price": null,
+        "available": true
+      },
+      {
+        "product_id": "mcnuggets_10",
+        "name": "McNuggets 10 pzas",
+        "price": 117.33,
+        "original_price": null,
+        "available": true
+      }
+    ],
+    "delivery_fee": 47.11,
+    "service_fee": 11.83,
+    "estimated_delivery_time": "25-49 min",
+    "active_discounts": [],
+    "total_price": 464.05,
+    "error": null
+  },
+  {
+    "platform": "uber_eats",
+    "address_id": 8,
+    "address": "Eje 6 Sur, Leyes de Reforma",
+    "zone": "oriente",
+    "nse": "bajo",
+    "store_id": "burger_king",
+    "store_name": "Burger King",
+    "timestamp": "2026-03-22T15:22:35.386211",
+    "store_available": true,
+    "products": [
+      {
+        "product_id": "whopper",
+        "name": "Whopper",
+        "price": 102.37,
+        "original_price": null,
+        "available": true
+      },
+      {
+        "product_id": "combo_whopper",
+        "name": "Combo Whopper",
+        "price": 141.08,
+        "original_price": null,
+        "available": true
+      }
+    ],
+    "delivery_fee": 39.25,
+    "service_fee": 11.78,
+    "estimated_delivery_time": "32-44 min",
+    "active_discounts": [
+      "15% off"
+    ],
+    "total_price": 294.48,
+    "error": null
+  },
+  {
+    "platform": "uber_eats",
+    "address_id": 8,
+    "address": "Eje 6 Sur, Leyes de Reforma",
+    "zone": "oriente",
+    "nse": "bajo",
+    "store_id": "starbucks",
+    "store_name": "Starbucks",
+    "timestamp": "2026-03-22T15:22:35.386211",
+    "store_available": true,
+    "products": [
+      {
+        "product_id": "caffe_americano",
+        "name": "Caffe Americano Grande",
+        "price": 75.6,
+        "original_price": null,
+        "available": true
+      },
+      {
+        "product_id": "frappuccino_mocha",
+        "name": "Frappuccino Mocha Grande",
+        "price": 110.91,
+        "original_price": null,
+        "available": true
+      }
+    ],
+    "delivery_fee": 48.43,
+    "service_fee": 13.04,
+    "estimated_delivery_time": "33-43 min",
+    "active_discounts": [],
+    "total_price": 247.98,
+    "error": null
+  },
+  {
+    "platform": "uber_eats",
+    "address_id": 9,
+    "address": "Av. Santa Fe 440, Santa Fe",
+    "zone": "poniente",
+    "nse": "alto",
+    "store_id": "mcdonalds",
+    "store_name": "McDonald's",
+    "timestamp": "2026-03-22T15:22:35.386211",
+    "store_available": false,
+    "products": [],
+    "delivery_fee": null,
+    "service_fee": null,
+    "estimated_delivery_time": null,
+    "active_discounts": [],
+    "total_price": null,
+    "error": "Tienda 'McDonald's' no disponible en esta zona"
+  },
+  {
+    "platform": "uber_eats",
+    "address_id": 9,
+    "address": "Av. Santa Fe 440, Santa Fe",
+    "zone": "poniente",
+    "nse": "alto",
+    "store_id": "burger_king",
+    "store_name": "Burger King",
+    "timestamp": "2026-03-22T15:22:35.386211",
+    "store_available": true,
+    "products": [
+      {
+        "product_id": "whopper",
+        "name": "Whopper",
+        "price": 105.52,
+        "original_price": 122.56,
+        "available": true
+      },
+      {
+        "product_id": "combo_whopper",
+        "name": "Combo Whopper",
+        "price": 163.88,
+        "original_price": null,
+        "available": true
+      }
+    ],
+    "delivery_fee": 33.88,
+    "service_fee": 12.48,
+    "estimated_delivery_time": "20-35 min",
+    "active_discounts": [],
+    "total_price": 315.76,
+    "error": null
+  },
+  {
+    "platform": "uber_eats",
+    "address_id": 9,
+    "address": "Av. Santa Fe 440, Santa Fe",
+    "zone": "poniente",
+    "nse": "alto",
+    "store_id": "starbucks",
+    "store_name": "Starbucks",
+    "timestamp": "2026-03-22T15:22:35.386211",
+    "store_available": true,
+    "products": [
+      {
+        "product_id": "caffe_americano",
+        "name": "Caffe Americano Grande",
+        "price": 78.13,
+        "original_price": null,
+        "available": true
+      },
+      {
+        "product_id": "frappuccino_mocha",
+        "name": "Frappuccino Mocha Grande",
+        "price": 114.66,
+        "original_price": 148.18,
+        "available": true
+      }
+    ],
+    "delivery_fee": 32.45,
+    "service_fee": 13.08,
+    "estimated_delivery_time": "22-31 min",
+    "active_discounts": [],
+    "total_price": 238.32,
+    "error": null
+  },
+  {
+    "platform": "uber_eats",
+    "address_id": 10,
+    "address": "Av. Revolución 1500, Guadalupe Inn",
+    "zone": "poniente",
+    "nse": "medio",
+    "store_id": "mcdonalds",
+    "store_name": "McDonald's",
+    "timestamp": "2026-03-22T15:22:35.386211",
+    "store_available": true,
+    "products": [
+      {
+        "product_id": "big_mac",
+        "name": "Big Mac",
+        "price": 111.26,
+        "original_price": null,
+        "available": true
+      },
+      {
+        "product_id": "mctrio_big_mac",
+        "name": "McTrio Big Mac",
+        "price": 184.81,
+        "original_price": null,
+        "available": true
+      },
+      {
+        "product_id": "mcnuggets_10",
+        "name": "McNuggets 10 pzas",
+        "price": 128.93,
+        "original_price": null,
+        "available": true
+      }
+    ],
+    "delivery_fee": 0.0,
+    "service_fee": 11.57,
+    "estimated_delivery_time": "14-32 min",
+    "active_discounts": [
+      "Envío Gratis"
+    ],
+    "total_price": 436.57,
+    "error": null
+  },
+  {
+    "platform": "uber_eats",
+    "address_id": 10,
+    "address": "Av. Revolución 1500, Guadalupe Inn",
+    "zone": "poniente",
+    "nse": "medio",
+    "store_id": "burger_king",
+    "store_name": "Burger King",
+    "timestamp": "2026-03-22T15:22:35.386211",
+    "store_available": true,
+    "products": [
+      {
+        "product_id": "whopper",
+        "name": "Whopper",
+        "price": 106.71,
+        "original_price": null,
+        "available": true
+      },
+      {
+        "product_id": "combo_whopper",
+        "name": "Combo Whopper",
+        "price": 147.82,
+        "original_price": 170.06,
+        "available": true
+      }
+    ],
+    "delivery_fee": 34.93,
+    "service_fee": 12.88,
+    "estimated_delivery_time": "12-37 min",
+    "active_discounts": [],
+    "total_price": 302.34,
+    "error": null
+  },
+  {
+    "platform": "uber_eats",
+    "address_id": 10,
+    "address": "Av. Revolución 1500, Guadalupe Inn",
+    "zone": "poniente",
+    "nse": "medio",
+    "store_id": "starbucks",
+    "store_name": "Starbucks",
+    "timestamp": "2026-03-22T15:22:35.386211",
+    "store_available": true,
+    "products": [
+      {
+        "product_id": "caffe_americano",
+        "name": "Caffe Americano Grande",
+        "price": 74.52,
+        "original_price": null,
+        "available": true
+      },
+      {
+        "product_id": "frappuccino_mocha",
+        "name": "Frappuccino Mocha Grande",
+        "price": 111.98,
+        "original_price": null,
+        "available": true
+      }
+    ],
+    "delivery_fee": 28.56,
+    "service_fee": 11.11,
+    "estimated_delivery_time": "19-28 min",
+    "active_discounts": [
+      "Spend $200, Save $40"
+    ],
+    "total_price": 226.17,
+    "error": null
+  },
+  {
+    "platform": "didi_food",
+    "address_id": 1,
+    "address": "Eje Central Lázaro Cárdenas 26, Centro Histórico",
+    "zone": "centro",
+    "nse": "medio",
+    "store_id": "mcdonalds",
+    "store_name": "McDonald's",
+    "timestamp": "2026-03-22T15:22:35.386211",
+    "store_available": true,
+    "products": [
+      {
+        "product_id": "big_mac",
+        "name": "Big Mac",
+        "price": 107.2,
+        "original_price": null,
+        "available": true
+      },
+      {
+        "product_id": "mctrio_big_mac",
+        "name": "McTrio Big Mac",
+        "price": 173.39,
+        "original_price": null,
+        "available": true
+      },
+      {
+        "product_id": "mcnuggets_10",
+        "name": "McNuggets 10 pzas",
+        "price": 110.55,
+        "original_price": null,
+        "available": true
+      }
+    ],
+    "delivery_fee": 17.23,
+    "service_fee": 7.61,
+    "estimated_delivery_time": "24-41 min",
+    "active_discounts": [],
+    "total_price": 415.98,
+    "error": null
+  },
+  {
+    "platform": "didi_food",
+    "address_id": 1,
+    "address": "Eje Central Lázaro Cárdenas 26, Centro Histórico",
+    "zone": "centro",
+    "nse": "medio",
+    "store_id": "burger_king",
+    "store_name": "Burger King",
+    "timestamp": "2026-03-22T15:22:35.386211",
+    "store_available": false,
+    "products": [],
+    "delivery_fee": null,
+    "service_fee": null,
+    "estimated_delivery_time": null,
+    "active_discounts": [],
+    "total_price": null,
+    "error": "Tienda 'Burger King' no disponible en esta zona"
+  },
+  {
+    "platform": "didi_food",
+    "address_id": 1,
+    "address": "Eje Central Lázaro Cárdenas 26, Centro Histórico",
+    "zone": "centro",
+    "nse": "medio",
+    "store_id": "starbucks",
+    "store_name": "Starbucks",
+    "timestamp": "2026-03-22T15:22:35.386211",
+    "store_available": true,
+    "products": [
+      {
+        "product_id": "caffe_americano",
+        "name": "Caffe Americano Grande",
+        "price": 68.35,
+        "original_price": null,
+        "available": false
+      },
+      {
+        "product_id": "frappuccino_mocha",
+        "name": "Frappuccino Mocha Grande",
+        "price": 99.08,
+        "original_price": null,
+        "available": true
+      }
+    ],
+    "delivery_fee": 18.21,
+    "service_fee": 7.41,
+    "estimated_delivery_time": "28-39 min",
+    "active_discounts": [],
+    "total_price": 124.7,
+    "error": null
+  },
+  {
+    "platform": "didi_food",
+    "address_id": 2,
+    "address": "Av. Paseo de la Reforma 222, Juárez",
+    "zone": "centro",
+    "nse": "alto",
+    "store_id": "mcdonalds",
+    "store_name": "McDonald's",
+    "timestamp": "2026-03-22T15:22:35.386211",
+    "store_available": true,
+    "products": [
+      {
+        "product_id": "big_mac",
+        "name": "Big Mac",
+        "price": 108.03,
+        "original_price": null,
+        "available": false
+      },
+      {
+        "product_id": "mctrio_big_mac",
+        "name": "McTrio Big Mac",
+        "price": 183.56,
+        "original_price": 221.69,
+        "available": true
+      },
+      {
+        "product_id": "mcnuggets_10",
+        "name": "McNuggets 10 pzas",
+        "price": 121.38,
+        "original_price": null,
+        "available": true
+      }
+    ],
+    "delivery_fee": 18.57,
+    "service_fee": 6.56,
+    "estimated_delivery_time": "29-41 min",
+    "active_discounts": [
+      "Cupón $40 OFF"
+    ],
+    "total_price": 330.07,
+    "error": null
+  },
+  {
+    "platform": "didi_food",
+    "address_id": 2,
+    "address": "Av. Paseo de la Reforma 222, Juárez",
+    "zone": "centro",
+    "nse": "alto",
+    "store_id": "burger_king",
+    "store_name": "Burger King",
+    "timestamp": "2026-03-22T15:22:35.386211",
+    "store_available": true,
+    "products": [
+      {
+        "product_id": "whopper",
+        "name": "Whopper",
+        "price": 102.19,
+        "original_price": null,
+        "available": true
+      },
+      {
+        "product_id": "combo_whopper",
+        "name": "Combo Whopper",
+        "price": 150.52,
+        "original_price": null,
+        "available": true
+      }
+    ],
+    "delivery_fee": 0.0,
+    "service_fee": 6.99,
+    "estimated_delivery_time": "28-44 min",
+    "active_discounts": [
+      "Envío Gratis"
+    ],
+    "total_price": 259.7,
+    "error": null
+  },
+  {
+    "platform": "didi_food",
+    "address_id": 2,
+    "address": "Av. Paseo de la Reforma 222, Juárez",
+    "zone": "centro",
+    "nse": "alto",
+    "store_id": "starbucks",
+    "store_name": "Starbucks",
+    "timestamp": "2026-03-22T15:22:35.386211",
+    "store_available": true,
+    "products": [
+      {
+        "product_id": "caffe_americano",
+        "name": "Caffe Americano Grande",
+        "price": 73.86,
+        "original_price": 94.7,
+        "available": true
+      },
+      {
+        "product_id": "frappuccino_mocha",
+        "name": "Frappuccino Mocha Grande",
+        "price": 100.25,
+        "original_price": null,
+        "available": false
+      }
+    ],
+    "delivery_fee": 16.6,
+    "service_fee": 7.39,
+    "estimated_delivery_time": "29-41 min",
+    "active_discounts": [],
+    "total_price": 97.85,
+    "error": null
+  },
+  {
+    "platform": "didi_food",
+    "address_id": 3,
+    "address": "Av. Insurgentes Sur 1602, Crédito Constructor",
+    "zone": "sur",
+    "nse": "alto",
+    "store_id": "mcdonalds",
+    "store_name": "McDonald's",
+    "timestamp": "2026-03-22T15:22:35.386211",
+    "store_available": true,
+    "products": [
+      {
+        "product_id": "big_mac",
+        "name": "Big Mac",
+        "price": 114.13,
+        "original_price": null,
+        "available": true
+      },
+      {
+        "product_id": "mctrio_big_mac",
+        "name": "McTrio Big Mac",
+        "price": 180.38,
+        "original_price": null,
+        "available": true
+      },
+      {
+        "product_id": "mcnuggets_10",
+        "name": "McNuggets 10 pzas",
+        "price": 125.25,
+        "original_price": 139.49,
+        "available": true
+      }
+    ],
+    "delivery_fee": 29.21,
+    "service_fee": 7.7,
+    "estimated_delivery_time": "31-41 min",
+    "active_discounts": [],
+    "total_price": 456.67,
+    "error": null
+  },
+  {
+    "platform": "didi_food",
+    "address_id": 3,
+    "address": "Av. Insurgentes Sur 1602, Crédito Constructor",
+    "zone": "sur",
+    "nse": "alto",
+    "store_id": "burger_king",
+    "store_name": "Burger King",
+    "timestamp": "2026-03-22T15:22:35.386211",
+    "store_available": true,
+    "products": [
+      {
+        "product_id": "whopper",
+        "name": "Whopper",
+        "price": 95.77,
+        "original_price": 111.08,
+        "available": true
+      },
+      {
+        "product_id": "combo_whopper",
+        "name": "Combo Whopper",
+        "price": 149.58,
+        "original_price": 175.26,
+        "available": true
+      }
+    ],
+    "delivery_fee": 22.44,
+    "service_fee": 6.88,
+    "estimated_delivery_time": "27-42 min",
+    "active_discounts": [
+      "Super Martes 2x1"
+    ],
+    "total_price": 274.67,
+    "error": null
+  },
+  {
+    "platform": "didi_food",
+    "address_id": 3,
+    "address": "Av. Insurgentes Sur 1602, Crédito Constructor",
+    "zone": "sur",
+    "nse": "alto",
+    "store_id": "starbucks",
+    "store_name": "Starbucks",
+    "timestamp": "2026-03-22T15:22:35.386211",
+    "store_available": true,
+    "products": [
+      {
+        "product_id": "caffe_americano",
+        "name": "Caffe Americano Grande",
+        "price": 72.25,
+        "original_price": null,
+        "available": true
+      },
+      {
+        "product_id": "frappuccino_mocha",
+        "name": "Frappuccino Mocha Grande",
+        "price": 100.24,
+        "original_price": null,
+        "available": true
+      }
+    ],
+    "delivery_fee": 22.55,
+    "service_fee": 6.31,
+    "estimated_delivery_time": "29-50 min",
+    "active_discounts": [],
+    "total_price": 201.35,
+    "error": null
+  },
+  {
+    "platform": "didi_food",
+    "address_id": 4,
+    "address": "Calz. de Tlalpan 1640, Country Club",
+    "zone": "sur",
+    "nse": "alto",
+    "store_id": "mcdonalds",
+    "store_name": "McDonald's",
+    "timestamp": "2026-03-22T15:22:35.386211",
+    "store_available": true,
+    "products": [
+      {
+        "product_id": "big_mac",
+        "name": "Big Mac",
+        "price": 115.16,
+        "original_price": null,
+        "available": true
+      },
+      {
+        "product_id": "mctrio_big_mac",
+        "name": "McTrio Big Mac",
+        "price": 192.24,
+        "original_price": null,
+        "available": true
+      },
+      {
+        "product_id": "mcnuggets_10",
+        "name": "McNuggets 10 pzas",
+        "price": 118.36,
+        "original_price": null,
+        "available": true
+      }
+    ],
+    "delivery_fee": 21.07,
+    "service_fee": 6.83,
+    "estimated_delivery_time": "29-44 min",
+    "active_discounts": [
+      "Cupón $40 OFF"
+    ],
+    "total_price": 453.66,
+    "error": null
+  },
+  {
+    "platform": "didi_food",
+    "address_id": 4,
+    "address": "Calz. de Tlalpan 1640, Country Club",
+    "zone": "sur",
+    "nse": "alto",
+    "store_id": "burger_king",
+    "store_name": "Burger King",
+    "timestamp": "2026-03-22T15:22:35.386211",
+    "store_available": true,
+    "products": [
+      {
+        "product_id": "whopper",
+        "name": "Whopper",
+        "price": 100.41,
+        "original_price": null,
+        "available": true
+      },
+      {
+        "product_id": "combo_whopper",
+        "name": "Combo Whopper",
+        "price": 145.38,
+        "original_price": null,
+        "available": true
+      }
+    ],
+    "delivery_fee": 29.04,
+    "service_fee": 6.7,
+    "estimated_delivery_time": "34-45 min",
+    "active_discounts": [
+      "Descuento de bienvenida"
+    ],
+    "total_price": 281.53,
+    "error": null
+  },
+  {
+    "platform": "didi_food",
+    "address_id": 4,
+    "address": "Calz. de Tlalpan 1640, Country Club",
+    "zone": "sur",
+    "nse": "alto",
+    "store_id": "starbucks",
+    "store_name": "Starbucks",
+    "timestamp": "2026-03-22T15:22:35.386211",
+    "store_available": true,
+    "products": [
+      {
+        "product_id": "caffe_americano",
+        "name": "Caffe Americano Grande",
+        "price": 72.67,
+        "original_price": null,
+        "available": true
+      },
+      {
+        "product_id": "frappuccino_mocha",
+        "name": "Frappuccino Mocha Grande",
+        "price": 107.47,
+        "original_price": null,
+        "available": true
+      }
+    ],
+    "delivery_fee": 26.46,
+    "service_fee": 6.73,
+    "estimated_delivery_time": "34-45 min",
+    "active_discounts": [],
+    "total_price": 213.33,
+    "error": null
+  },
+  {
+    "platform": "didi_food",
+    "address_id": 5,
+    "address": "Av. Insurgentes Norte 1500, Tepeyac",
+    "zone": "norte",
+    "nse": "medio",
+    "store_id": "mcdonalds",
+    "store_name": "McDonald's",
+    "timestamp": "2026-03-22T15:22:35.386211",
+    "store_available": true,
+    "products": [
+      {
+        "product_id": "big_mac",
+        "name": "Big Mac",
+        "price": 102.85,
+        "original_price": null,
+        "available": true
+      },
+      {
+        "product_id": "mctrio_big_mac",
+        "name": "McTrio Big Mac",
+        "price": 168.56,
+        "original_price": null,
+        "available": false
+      },
+      {
+        "product_id": "mcnuggets_10",
+        "name": "McNuggets 10 pzas",
+        "price": 115.35,
+        "original_price": null,
+        "available": true
+      }
+    ],
+    "delivery_fee": 24.83,
+    "service_fee": 7.45,
+    "estimated_delivery_time": "34-50 min",
+    "active_discounts": [],
+    "total_price": 250.48,
+    "error": null
+  },
+  {
+    "platform": "didi_food",
+    "address_id": 5,
+    "address": "Av. Insurgentes Norte 1500, Tepeyac",
+    "zone": "norte",
+    "nse": "medio",
+    "store_id": "burger_king",
+    "store_name": "Burger King",
+    "timestamp": "2026-03-22T15:22:35.386211",
+    "store_available": true,
+    "products": [
+      {
+        "product_id": "whopper",
+        "name": "Whopper",
+        "price": 90.97,
+        "original_price": null,
+        "available": true
+      },
+      {
+        "product_id": "combo_whopper",
+        "name": "Combo Whopper",
+        "price": 147.56,
+        "original_price": null,
+        "available": true
+      }
+    ],
+    "delivery_fee": 0.0,
+    "service_fee": 7.08,
+    "estimated_delivery_time": "36-45 min",
+    "active_discounts": [
+      "Envío Gratis",
+      "Descuento de bienvenida"
+    ],
+    "total_price": 245.61,
+    "error": null
+  },
+  {
+    "platform": "didi_food",
+    "address_id": 5,
+    "address": "Av. Insurgentes Norte 1500, Tepeyac",
+    "zone": "norte",
+    "nse": "medio",
+    "store_id": "starbucks",
+    "store_name": "Starbucks",
+    "timestamp": "2026-03-22T15:22:35.386211",
+    "store_available": true,
+    "products": [
+      {
+        "product_id": "caffe_americano",
+        "name": "Caffe Americano Grande",
+        "price": 69.18,
+        "original_price": null,
+        "available": true
+      },
+      {
+        "product_id": "frappuccino_mocha",
+        "name": "Frappuccino Mocha Grande",
+        "price": 102.19,
+        "original_price": null,
+        "available": true
+      }
+    ],
+    "delivery_fee": 24.57,
+    "service_fee": 6.34,
+    "estimated_delivery_time": "38-50 min",
+    "active_discounts": [],
+    "total_price": 202.28,
+    "error": null
+  },
+  {
+    "platform": "didi_food",
+    "address_id": 6,
+    "address": "Calz. Vallejo 1090, Nueva Industrial Vallejo",
+    "zone": "norte",
+    "nse": "bajo",
+    "store_id": "mcdonalds",
+    "store_name": "McDonald's",
+    "timestamp": "2026-03-22T15:22:35.386211",
+    "store_available": true,
+    "products": [
+      {
+        "product_id": "big_mac",
+        "name": "Big Mac",
+        "price": 95.39,
+        "original_price": null,
+        "available": true
+      },
+      {
+        "product_id": "mctrio_big_mac",
+        "name": "McTrio Big Mac",
+        "price": 162.96,
+        "original_price": null,
+        "available": true
+      },
+      {
+        "product_id": "mcnuggets_10",
+        "name": "McNuggets 10 pzas",
+        "price": 114.13,
+        "original_price": null,
+        "available": true
+      }
+    ],
+    "delivery_fee": 0.0,
+    "service_fee": 7.54,
+    "estimated_delivery_time": "37-50 min",
+    "active_discounts": [
+      "Envío Gratis"
+    ],
+    "total_price": 380.02,
+    "error": null
+  },
+  {
+    "platform": "didi_food",
+    "address_id": 6,
+    "address": "Calz. Vallejo 1090, Nueva Industrial Vallejo",
+    "zone": "norte",
+    "nse": "bajo",
+    "store_id": "burger_king",
+    "store_name": "Burger King",
+    "timestamp": "2026-03-22T15:22:35.386211",
+    "store_available": true,
+    "products": [
+      {
+        "product_id": "whopper",
+        "name": "Whopper",
+        "price": 94.27,
+        "original_price": null,
+        "available": true
+      },
+      {
+        "product_id": "combo_whopper",
+        "name": "Combo Whopper",
+        "price": 132.99,
+        "original_price": null,
+        "available": true
+      }
+    ],
+    "delivery_fee": 27.38,
+    "service_fee": 6.87,
+    "estimated_delivery_time": "30-50 min",
+    "active_discounts": [
+      "Cupón $40 OFF"
+    ],
+    "total_price": 261.51,
+    "error": null
+  },
+  {
+    "platform": "didi_food",
+    "address_id": 6,
+    "address": "Calz. Vallejo 1090, Nueva Industrial Vallejo",
+    "zone": "norte",
+    "nse": "bajo",
+    "store_id": "starbucks",
+    "store_name": "Starbucks",
+    "timestamp": "2026-03-22T15:22:35.386211",
+    "store_available": false,
+    "products": [],
+    "delivery_fee": null,
+    "service_fee": null,
+    "estimated_delivery_time": null,
+    "active_discounts": [],
+    "total_price": null,
+    "error": "Tienda 'Starbucks' no disponible en esta zona"
+  },
+  {
+    "platform": "didi_food",
+    "address_id": 7,
+    "address": "Calz. Ignacio Zaragoza 1700, Ejército de Oriente",
+    "zone": "oriente",
+    "nse": "bajo",
+    "store_id": "mcdonalds",
+    "store_name": "McDonald's",
+    "timestamp": "2026-03-22T15:22:35.386211",
+    "store_available": false,
+    "products": [],
+    "delivery_fee": null,
+    "service_fee": null,
+    "estimated_delivery_time": null,
+    "active_discounts": [],
+    "total_price": null,
+    "error": "Tienda 'McDonald's' no disponible en esta zona"
+  },
+  {
+    "platform": "didi_food",
+    "address_id": 7,
+    "address": "Calz. Ignacio Zaragoza 1700, Ejército de Oriente",
+    "zone": "oriente",
+    "nse": "bajo",
+    "store_id": "burger_king",
+    "store_name": "Burger King",
+    "timestamp": "2026-03-22T15:22:35.386211",
+    "store_available": true,
+    "products": [
+      {
+        "product_id": "whopper",
+        "name": "Whopper",
+        "price": 91.93,
+        "original_price": null,
+        "available": false
+      },
+      {
+        "product_id": "combo_whopper",
+        "name": "Combo Whopper",
+        "price": 135.8,
+        "original_price": null,
+        "available": true
+      }
+    ],
+    "delivery_fee": 27.59,
+    "service_fee": 7.49,
+    "estimated_delivery_time": "45-53 min",
+    "active_discounts": [],
+    "total_price": 170.88,
+    "error": null
+  },
+  {
+    "platform": "didi_food",
+    "address_id": 7,
+    "address": "Calz. Ignacio Zaragoza 1700, Ejército de Oriente",
+    "zone": "oriente",
+    "nse": "bajo",
+    "store_id": "starbucks",
+    "store_name": "Starbucks",
+    "timestamp": "2026-03-22T15:22:35.386211",
+    "store_available": true,
+    "products": [
+      {
+        "product_id": "caffe_americano",
+        "name": "Caffe Americano Grande",
+        "price": 61.51,
+        "original_price": null,
+        "available": true
+      },
+      {
+        "product_id": "frappuccino_mocha",
+        "name": "Frappuccino Mocha Grande",
+        "price": 90.53,
+        "original_price": null,
+        "available": true
+      }
+    ],
+    "delivery_fee": 35.95,
+    "service_fee": 6.59,
+    "estimated_delivery_time": "38-55 min",
+    "active_discounts": [],
+    "total_price": 194.58,
+    "error": null
+  },
+  {
+    "platform": "didi_food",
+    "address_id": 8,
+    "address": "Eje 6 Sur, Leyes de Reforma",
+    "zone": "oriente",
+    "nse": "bajo",
+    "store_id": "mcdonalds",
+    "store_name": "McDonald's",
+    "timestamp": "2026-03-22T15:22:35.386211",
+    "store_available": false,
+    "products": [],
+    "delivery_fee": null,
+    "service_fee": null,
+    "estimated_delivery_time": null,
+    "active_discounts": [],
+    "total_price": null,
+    "error": "Tienda 'McDonald's' no disponible en esta zona"
+  },
+  {
+    "platform": "didi_food",
+    "address_id": 8,
+    "address": "Eje 6 Sur, Leyes de Reforma",
+    "zone": "oriente",
+    "nse": "bajo",
+    "store_id": "burger_king",
+    "store_name": "Burger King",
+    "timestamp": "2026-03-22T15:22:35.386211",
+    "store_available": true,
+    "products": [
+      {
+        "product_id": "whopper",
+        "name": "Whopper",
+        "price": 88.24,
+        "original_price": null,
+        "available": false
+      },
+      {
+        "product_id": "combo_whopper",
+        "name": "Combo Whopper",
+        "price": 138.3,
+        "original_price": null,
+        "available": true
+      }
+    ],
+    "delivery_fee": 37.26,
+    "service_fee": 6.48,
+    "estimated_delivery_time": "38-59 min",
+    "active_discounts": [],
+    "total_price": 182.04,
+    "error": null
+  },
+  {
+    "platform": "didi_food",
+    "address_id": 8,
+    "address": "Eje 6 Sur, Leyes de Reforma",
+    "zone": "oriente",
+    "nse": "bajo",
+    "store_id": "starbucks",
+    "store_name": "Starbucks",
+    "timestamp": "2026-03-22T15:22:35.386211",
+    "store_available": true,
+    "products": [
+      {
+        "product_id": "caffe_americano",
+        "name": "Caffe Americano Grande",
+        "price": 61.71,
+        "original_price": null,
+        "available": true
+      },
+      {
+        "product_id": "frappuccino_mocha",
+        "name": "Frappuccino Mocha Grande",
+        "price": 96.36,
+        "original_price": null,
+        "available": true
+      }
+    ],
+    "delivery_fee": 32.67,
+    "service_fee": 6.45,
+    "estimated_delivery_time": "44-50 min",
+    "active_discounts": [],
+    "total_price": 197.19,
+    "error": null
+  },
+  {
+    "platform": "didi_food",
+    "address_id": 9,
+    "address": "Av. Santa Fe 440, Santa Fe",
+    "zone": "poniente",
+    "nse": "alto",
+    "store_id": "mcdonalds",
+    "store_name": "McDonald's",
+    "timestamp": "2026-03-22T15:22:35.386211",
+    "store_available": false,
+    "products": [],
+    "delivery_fee": null,
+    "service_fee": null,
+    "estimated_delivery_time": null,
+    "active_discounts": [],
+    "total_price": null,
+    "error": "Tienda 'McDonald's' no disponible en esta zona"
+  },
+  {
+    "platform": "didi_food",
+    "address_id": 9,
+    "address": "Av. Santa Fe 440, Santa Fe",
+    "zone": "poniente",
+    "nse": "alto",
+    "store_id": "burger_king",
+    "store_name": "Burger King",
+    "timestamp": "2026-03-22T15:22:35.386211",
+    "store_available": true,
+    "products": [
+      {
+        "product_id": "whopper",
+        "name": "Whopper",
+        "price": 97.77,
+        "original_price": null,
+        "available": true
+      },
+      {
+        "product_id": "combo_whopper",
+        "name": "Combo Whopper",
+        "price": 159.84,
+        "original_price": null,
+        "available": true
+      }
+    ],
+    "delivery_fee": 18.97,
+    "service_fee": 7.3,
+    "estimated_delivery_time": "23-42 min",
+    "active_discounts": [],
+    "total_price": 283.88,
+    "error": null
+  },
+  {
+    "platform": "didi_food",
+    "address_id": 9,
+    "address": "Av. Santa Fe 440, Santa Fe",
+    "zone": "poniente",
+    "nse": "alto",
+    "store_id": "starbucks",
+    "store_name": "Starbucks",
+    "timestamp": "2026-03-22T15:22:35.386211",
+    "store_available": true,
+    "products": [
+      {
+        "product_id": "caffe_americano",
+        "name": "Caffe Americano Grande",
+        "price": 69.79,
+        "original_price": null,
+        "available": true
+      },
+      {
+        "product_id": "frappuccino_mocha",
+        "name": "Frappuccino Mocha Grande",
+        "price": 102.13,
+        "original_price": null,
+        "available": true
+      }
+    ],
+    "delivery_fee": 0.0,
+    "service_fee": 7.15,
+    "estimated_delivery_time": "23-47 min",
+    "active_discounts": [
+      "Envío Gratis"
+    ],
+    "total_price": 179.07,
+    "error": null
+  },
+  {
+    "platform": "didi_food",
+    "address_id": 10,
+    "address": "Av. Revolución 1500, Guadalupe Inn",
+    "zone": "poniente",
+    "nse": "medio",
+    "store_id": "mcdonalds",
+    "store_name": "McDonald's",
+    "timestamp": "2026-03-22T15:22:35.386211",
+    "store_available": true,
+    "products": [
+      {
+        "product_id": "big_mac",
+        "name": "Big Mac",
+        "price": 107.32,
+        "original_price": null,
+        "available": true
+      },
+      {
+        "product_id": "mctrio_big_mac",
+        "name": "McTrio Big Mac",
+        "price": 170.25,
+        "original_price": null,
+        "available": true
+      },
+      {
+        "product_id": "mcnuggets_10",
+        "name": "McNuggets 10 pzas",
+        "price": 114.03,
+        "original_price": 135.17,
+        "available": true
+      }
+    ],
+    "delivery_fee": 21.37,
+    "service_fee": 6.51,
+    "estimated_delivery_time": "23-38 min",
+    "active_discounts": [],
+    "total_price": 419.48,
+    "error": null
+  },
+  {
+    "platform": "didi_food",
+    "address_id": 10,
+    "address": "Av. Revolución 1500, Guadalupe Inn",
+    "zone": "poniente",
+    "nse": "medio",
+    "store_id": "burger_king",
+    "store_name": "Burger King",
+    "timestamp": "2026-03-22T15:22:35.386211",
+    "store_available": true,
+    "products": [
+      {
+        "product_id": "whopper",
+        "name": "Whopper",
+        "price": 91.17,
+        "original_price": null,
+        "available": true
+      },
+      {
+        "product_id": "combo_whopper",
+        "name": "Combo Whopper",
+        "price": 145.82,
+        "original_price": null,
+        "available": true
+      }
+    ],
+    "delivery_fee": 20.97,
+    "service_fee": 6.47,
+    "estimated_delivery_time": "32-43 min",
+    "active_discounts": [],
+    "total_price": 264.43,
+    "error": null
+  },
+  {
+    "platform": "didi_food",
+    "address_id": 10,
+    "address": "Av. Revolución 1500, Guadalupe Inn",
+    "zone": "poniente",
+    "nse": "medio",
+    "store_id": "starbucks",
+    "store_name": "Starbucks",
+    "timestamp": "2026-03-22T15:22:35.386211",
+    "store_available": true,
+    "products": [
+      {
+        "product_id": "caffe_americano",
+        "name": "Caffe Americano Grande",
+        "price": 71.19,
+        "original_price": null,
+        "available": true
+      },
+      {
+        "product_id": "frappuccino_mocha",
+        "name": "Frappuccino Mocha Grande",
+        "price": 99.77,
+        "original_price": null,
+        "available": true
+      }
+    ],
+    "delivery_fee": 20.02,
+    "service_fee": 6.45,
+    "estimated_delivery_time": "27-38 min",
+    "active_discounts": [],
+    "total_price": 197.43,
+    "error": null
+  }
+]

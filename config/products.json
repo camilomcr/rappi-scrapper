@@ -1,0 +1,89 @@
+{
+  "metadata": {
+    "description": "Productos estandarizados para comparacion de precios entre plataformas de delivery en CDMX",
+    "criteria": "Cadenas de fast food con presencia confirmada en Rappi, Uber Eats y DiDi Food. Productos individuales con nombres unicos y faciles de identificar."
+  },
+  "restaurants": [
+    {
+      "id": "mcdonalds",
+      "name": "McDonald's",
+      "search_terms": ["McDonald's", "McDonalds", "Mc Donald's", "McDonald"],
+      "products": [
+        {
+          "id": "big_mac",
+          "name": "Big Mac",
+          "search_terms": ["Big Mac", "BigMac"],
+          "category": "fast_food",
+          "type": "individual"
+        },
+        {
+          "id": "mctrio_big_mac",
+          "name": "McTrio Big Mac",
+          "search_terms": ["McTrio", "McTrío", "McCombo", "Combo Mediano", "Combo Big Mac"],
+          "category": "fast_food",
+          "type": "combo"
+        },
+        {
+          "id": "mcnuggets_10",
+          "name": "McNuggets 10 pzas",
+          "search_terms": ["McNuggets 10", "10 McNuggets", "Nuggets 10", "McNuggets 10 pzas", "McNuggets 10 Piezas"],
+          "category": "fast_food",
+          "type": "individual",
+          "max_price": 250
+        }
+      ]
+    },
+    {
+      "id": "burger_king",
+      "name": "Burger King",
+      "search_terms": ["Burger King", "BurgerKing", "BK"],
+      "products": [
+        {
+          "id": "whopper",
+          "name": "Whopper",
+          "search_terms": ["Whopper"],
+          "category": "fast_food",
+          "type": "individual"
+        },
+        {
+          "id": "combo_whopper",
+          "name": "Combo Whopper",
+          "search_terms": ["Combo Whopper", "Whopper Combo", "King Combo Whopper"],
+          "category": "fast_food",
+          "type": "combo"
+        }
+      ]
+    },
+    {
+      "id": "starbucks",
+      "name": "Starbucks",
+      "search_terms": ["Starbucks", "Starbucks Coffee"],
+      "products": [
+        {
+          "id": "caffe_americano",
+          "name": "Caffe Americano Grande",
+          "search_terms": ["Americano", "Caffe Americano", "Café Americano", "Americano Grande"],
+          "category": "beverages",
+          "type": "individual"
+        },
+        {
+          "id": "frappuccino_mocha",
+          "name": "Frappuccino Mocha Grande",
+          "search_terms": ["Frappuccino", "Mocha Frappuccino", "Frappuccino Mocha"],
+          "category": "beverages",
+          "type": "individual"
+        }
+      ]
+    }
+  ],
+  "stores": [],
+  "metrics_to_collect": [
+    "product_price",
+    "delivery_fee",
+    "service_fee",
+    "estimated_delivery_time",
+    "active_discounts",
+    "total_price",
+    "availability"
+  ]
+}
